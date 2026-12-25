@@ -6,7 +6,7 @@ Different parts of this project have different terms.
 | --- | --- |
 | Python and SQL code, tests, DAX measures | [MIT License](LICENSE) |
 | Report, PDF, website text and design, dashboards and their screenshots | © 2026 Reginald Magtibay. All rights reserved, subject to third-party rights |
-| Chapter opening images (chapters 3 to 6) | Original sculptural still lifes made for this project. © 2026 Reginald Magtibay, all rights reserved to the extent the law allows. No stock, press or series imagery was used |
+| Chapter opening images (chapters 3 to 6) | Original sculptural still lifes made for this project. © 2026 Reginald Magtibay, all rights reserved to the extent the law allows |
 | Data | The terms of each source, listed in [DATA_SOURCES.md](DATA_SOURCES.md) |
 | Playfair and Instrument Sans fonts | SIL Open Font License 1.1. Copies are in `site/assets/fonts` |
 
