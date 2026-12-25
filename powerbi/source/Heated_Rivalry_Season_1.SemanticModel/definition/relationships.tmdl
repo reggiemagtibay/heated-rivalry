@@ -1,0 +1,87 @@
+relationship 43ea30b4-68d4-5ca5-981c-faf3a4c811a6
+	fromColumn: pageviews_daily.date_key
+	toColumn: dim_date.date_key
+
+relationship a4305859-80fa-53be-a854-6f48007bdec9
+	fromColumn: pageviews_weekly.week_start_date
+	toColumn: dim_date.calendar_date
+
+relationship 24a57f38-0ad7-5870-8e8e-5e4859ad4b47
+	fromColumn: peer_daily.date_key
+	toColumn: dim_date.date_key
+
+relationship d9a484a0-6130-5106-9812-7318c8d23a00
+	fromColumn: actor_daily.date_key
+	toColumn: dim_date.date_key
+
+relationship 6dd51b37-ce02-58e5-a206-44484bfedeb1
+	fromColumn: google_trends_daily.observation_date
+	toColumn: dim_date.calendar_date
+
+relationship 11587582-d116-5e36-aff0-ea144a5eb929
+	fromColumn: wikipedia_pageviews_monthly.month_start
+	toColumn: dim_date.calendar_date
+
+relationship b8f4b3d4-8080-5ae0-9d36-5ee66632ba01
+	fromColumn: pageviews_daily.entity_id
+	toColumn: entities.entity_id
+
+relationship 8297327a-6ba2-5b99-99f0-38ab19eb59bd
+	fromColumn: pageviews_weekly.entity_id
+	toColumn: entities.entity_id
+
+relationship 7cc913f1-5254-53b8-96fe-c4ce91ab7dcf
+	fromColumn: peer_daily.entity_id
+	toColumn: entities.entity_id
+
+relationship 4612c2c0-01ff-5518-8731-54e2f2eccbf8
+	fromColumn: peer_windows.entity_id
+	toColumn: entities.entity_id
+
+relationship 6688b2a9-f512-5c5d-b177-2f7f58421f37
+	fromColumn: actor_daily.entity_id
+	toColumn: entities.entity_id
+
+relationship 44a3635c-7ff6-5280-8a70-584c35acfa24
+	fromColumn: google_trends_daily.entity_id
+	toColumn: entities.entity_id
+
+relationship 433348fa-3a89-538b-b4c6-1b972a7aa144
+	fromColumn: google_trends_regions.entity_id
+	toColumn: entities.entity_id
+
+relationship 4d567914-2f82-52c5-b291-fd570a0324c5
+	fromColumn: reported_statistics.entity_id
+	toColumn: entities.entity_id
+
+relationship b22a2e73-d4f6-5fa3-867e-054342c323cf
+	fromColumn: wikipedia_pageviews_monthly.entity_id
+	toColumn: entities.entity_id
+
+relationship bf40cdfe-a027-5809-bf7c-5b1a7363f112
+	fromColumn: event_windows.entity_id
+	toColumn: entities.entity_id
+
+relationship 8aa6e615-b82e-5951-8cb8-ee28805efafd
+	fromColumn: pageviews_daily.article_id
+	toColumn: articles.article_id
+
+relationship 4bd5e6f9-f2ba-519f-99d1-f5d5d2d3cef5
+	fromColumn: pageviews_weekly.article_id
+	toColumn: articles.article_id
+
+relationship 610a6ee3-8829-57fa-8688-e912e5bf17a4
+	fromColumn: peer_daily.article_id
+	toColumn: articles.article_id
+
+relationship 629961d1-3b64-501e-9d5e-4f8fdfb0e17b
+	fromColumn: peer_windows.article_id
+	toColumn: articles.article_id
+
+relationship 4fa612a2-465d-556c-994f-c95c96bb6d36
+	fromColumn: actor_daily.article_id
+	toColumn: articles.article_id
+
+relationship 9bcd3a2b-8d6c-5aee-9eb7-f49a9e691696
+	fromColumn: wikipedia_pageviews_monthly.article_id
+	toColumn: articles.article_id

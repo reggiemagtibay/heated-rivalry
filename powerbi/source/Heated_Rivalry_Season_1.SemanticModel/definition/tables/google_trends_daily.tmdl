@@ -1,0 +1,82 @@
+/// Daily worldwide search interest, Web Search, Arts & Entertainment category.
+table google_trends_daily
+	lineageTag: c28d3e6e-1884-5286-8f82-254fe60e6799
+
+	measure 'Relative Search Interest' = IF(HASONEVALUE('google_trends_daily'[query_group]) && HASONEVALUE('google_trends_daily'[topic_id]) && HASONEVALUE('google_trends_daily'[observation_date]), SELECTEDVALUE('google_trends_daily'[interest_index]))
+		formatString: #,0
+		lineageTag: 9263aa5d-37f2-4009-ac9c-cf6110cafafd
+
+	measure 'Launch Search Index' = CALCULATE([Relative Search Interest], 'google_trends_daily'[query_group] = "T3a")
+		formatString: #,0
+		lineageTag: d9e33cb7-79e2-4c3a-9397-548626316c4b
+
+	/// Google Trends query. Scores can be compared only inside one group
+	column query_group
+		dataType: string
+		lineageTag: d6622895-d8f8-5ac2-a0c4-faed3ee3a381
+		summarizeBy: none
+		sourceColumn: query_group
+
+	/// Identifier in entities
+	column entity_id
+		dataType: string
+		lineageTag: 275488b0-36e7-5f79-987a-63d513500b28
+		summarizeBy: none
+		sourceColumn: entity_id
+
+	/// Google Trends topic
+	column topic_label
+		dataType: string
+		lineageTag: 8a5a25ba-39a3-5e49-8a2d-35badcb7cd79
+		summarizeBy: none
+		sourceColumn: topic_label
+
+	/// Google topic identifier
+	column topic_id
+		dataType: string
+		lineageTag: d1415faa-08a0-5853-aaf2-48ec32b9a66b
+		summarizeBy: none
+		sourceColumn: topic_id
+
+	/// Day reported by Google
+	column observation_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: b08bf828-6c80-5b09-91ba-2f5096e32b1b
+		summarizeBy: none
+		sourceColumn: observation_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Value exactly as exported
+	column reported_value_raw
+		dataType: string
+		lineageTag: 5d8b181e-5efd-5514-b0f5-d6cd6813a8d2
+		summarizeBy: none
+		sourceColumn: reported_value_raw
+
+	/// Relative interest from 0 to 100. Blank if Google suppressed it
+	column interest_index
+		dataType: int64
+		formatString: 0
+		lineageTag: 6197f8c6-6564-5c22-8c04-caf5fb84c379
+		summarizeBy: none
+		sourceColumn: interest_index
+
+	/// Positive, reported zero or suppressed
+	column value_status
+		dataType: string
+		lineageTag: c06967d9-0c06-59a3-a22d-2fac59d0fdcd
+		summarizeBy: none
+		sourceColumn: value_status
+
+	partition google_trends_daily = m
+		mode: import
+		source =
+				let
+				    Source = ReadTable("source\google_trends_daily", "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"),
+				    Typed = Table.TransformColumnTypes(Source, {{"query_group", type text}, {"entity_id", type text}, {"topic_label", type text}, {"topic_id", type text}, {"observation_date", type date}, {"reported_value_raw", type text}, {"interest_index", Int64.Type}, {"value_status", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

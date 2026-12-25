@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this research, dataset or code, please cite it as below.
+title: "Heated Rivalry: The Economics of Obsession"
+abstract: An independent study of how attention to the television series Heated Rivalry built, lasted and reached books, music, hockey and fashion.
+type: dataset
+authors:
+  - family-names: Magtibay
+    given-names: Reginald
+version: 1.0.0
+date-released: "2026-12-25"
+url: "https://reggiemagtibay.github.io/heated-rivalry/"
+repository-code: "https://github.com/reggiemagtibay/heated-rivalry"

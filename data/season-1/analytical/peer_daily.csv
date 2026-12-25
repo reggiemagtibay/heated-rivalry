@@ -1,0 +1,449 @@
+date_key,observation_date,entity_id,article_id,wiki_project,language_edition,article_title,pageviews,premiere,finale,release_cadence,premiere_day,finale_day
+20220422,2022-04-22,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),42602,2022-04-22,2022-04-22,batch,0,0
+20220423,2022-04-23,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),59145,2022-04-22,2022-04-22,batch,1,1
+20220424,2022-04-24,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),68439,2022-04-22,2022-04-22,batch,2,2
+20220425,2022-04-25,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),73253,2022-04-22,2022-04-22,batch,3,3
+20220426,2022-04-26,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),66021,2022-04-22,2022-04-22,batch,4,4
+20220427,2022-04-27,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),59753,2022-04-22,2022-04-22,batch,5,5
+20220428,2022-04-28,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),59165,2022-04-22,2022-04-22,batch,6,6
+20220429,2022-04-29,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),50078,2022-04-22,2022-04-22,batch,7,7
+20220430,2022-04-30,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),50834,2022-04-22,2022-04-22,batch,8,8
+20220501,2022-05-01,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),54654,2022-04-22,2022-04-22,batch,9,9
+20220502,2022-05-02,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),50929,2022-04-22,2022-04-22,batch,10,10
+20220503,2022-05-03,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),39163,2022-04-22,2022-04-22,batch,11,11
+20220504,2022-05-04,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),33680,2022-04-22,2022-04-22,batch,12,12
+20220505,2022-05-05,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),29742,2022-04-22,2022-04-22,batch,13,13
+20220506,2022-05-06,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),27623,2022-04-22,2022-04-22,batch,14,14
+20220507,2022-05-07,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),28884,2022-04-22,2022-04-22,batch,15,15
+20220508,2022-05-08,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),31098,2022-04-22,2022-04-22,batch,16,16
+20220509,2022-05-09,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),27019,2022-04-22,2022-04-22,batch,17,17
+20220510,2022-05-10,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),23671,2022-04-22,2022-04-22,batch,18,18
+20220511,2022-05-11,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),21938,2022-04-22,2022-04-22,batch,19,19
+20220512,2022-05-12,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),18450,2022-04-22,2022-04-22,batch,20,20
+20220513,2022-05-13,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),18159,2022-04-22,2022-04-22,batch,21,21
+20220514,2022-05-14,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),17696,2022-04-22,2022-04-22,batch,22,22
+20220515,2022-05-15,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),20559,2022-04-22,2022-04-22,batch,23,23
+20220516,2022-05-16,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),23295,2022-04-22,2022-04-22,batch,24,24
+20220517,2022-05-17,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),21692,2022-04-22,2022-04-22,batch,25,25
+20220518,2022-05-18,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),17713,2022-04-22,2022-04-22,batch,26,26
+20220519,2022-05-19,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),15212,2022-04-22,2022-04-22,batch,27,27
+20220520,2022-05-20,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),21711,2022-04-22,2022-04-22,batch,28,28
+20220521,2022-05-21,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),18966,2022-04-22,2022-04-22,batch,29,29
+20220522,2022-05-22,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),19524,2022-04-22,2022-04-22,batch,30,30
+20220523,2022-05-23,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),16474,2022-04-22,2022-04-22,batch,31,31
+20220524,2022-05-24,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),14697,2022-04-22,2022-04-22,batch,32,32
+20220525,2022-05-25,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),12927,2022-04-22,2022-04-22,batch,33,33
+20220526,2022-05-26,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),11712,2022-04-22,2022-04-22,batch,34,34
+20220527,2022-05-27,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),10262,2022-04-22,2022-04-22,batch,35,35
+20220528,2022-05-28,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),9984,2022-04-22,2022-04-22,batch,36,36
+20220529,2022-05-29,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),11084,2022-04-22,2022-04-22,batch,37,37
+20220530,2022-05-30,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),10461,2022-04-22,2022-04-22,batch,38,38
+20220531,2022-05-31,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),10169,2022-04-22,2022-04-22,batch,39,39
+20220601,2022-06-01,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),9174,2022-04-22,2022-04-22,batch,40,40
+20220602,2022-06-02,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),8398,2022-04-22,2022-04-22,batch,41,41
+20220603,2022-06-03,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),8215,2022-04-22,2022-04-22,batch,42,42
+20220604,2022-06-04,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),8383,2022-04-22,2022-04-22,batch,43,43
+20220605,2022-06-05,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),9432,2022-04-22,2022-04-22,batch,44,44
+20220606,2022-06-06,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),10372,2022-04-22,2022-04-22,batch,45,45
+20220607,2022-06-07,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),7871,2022-04-22,2022-04-22,batch,46,46
+20220608,2022-06-08,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),7060,2022-04-22,2022-04-22,batch,47,47
+20220609,2022-06-09,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),6852,2022-04-22,2022-04-22,batch,48,48
+20220610,2022-06-10,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),6366,2022-04-22,2022-04-22,batch,49,49
+20220611,2022-06-11,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),6722,2022-04-22,2022-04-22,batch,50,50
+20220612,2022-06-12,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),7342,2022-04-22,2022-04-22,batch,51,51
+20220613,2022-06-13,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),6696,2022-04-22,2022-04-22,batch,52,52
+20220614,2022-06-14,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),6295,2022-04-22,2022-04-22,batch,53,53
+20220615,2022-06-15,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),6103,2022-04-22,2022-04-22,batch,54,54
+20220616,2022-06-16,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),5590,2022-04-22,2022-04-22,batch,55,55
+20220617,2022-06-17,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),5232,2022-04-22,2022-04-22,batch,56,56
+20220618,2022-06-18,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),5467,2022-04-22,2022-04-22,batch,57,57
+20220619,2022-06-19,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),5711,2022-04-22,2022-04-22,batch,58,58
+20220620,2022-06-20,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),5483,2022-04-22,2022-04-22,batch,59,59
+20220621,2022-06-21,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),5110,2022-04-22,2022-04-22,batch,60,60
+20220622,2022-06-22,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4382,2022-04-22,2022-04-22,batch,61,61
+20220623,2022-06-23,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4366,2022-04-22,2022-04-22,batch,62,62
+20220624,2022-06-24,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4180,2022-04-22,2022-04-22,batch,63,63
+20220625,2022-06-25,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4495,2022-04-22,2022-04-22,batch,64,64
+20220626,2022-06-26,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4668,2022-04-22,2022-04-22,batch,65,65
+20220627,2022-06-27,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4553,2022-04-22,2022-04-22,batch,66,66
+20220628,2022-06-28,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4437,2022-04-22,2022-04-22,batch,67,67
+20220629,2022-06-29,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4603,2022-04-22,2022-04-22,batch,68,68
+20220630,2022-06-30,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4295,2022-04-22,2022-04-22,batch,69,69
+20220701,2022-07-01,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4871,2022-04-22,2022-04-22,batch,70,70
+20220702,2022-07-02,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),7649,2022-04-22,2022-04-22,batch,71,71
+20220703,2022-07-03,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),10001,2022-04-22,2022-04-22,batch,72,72
+20220704,2022-07-04,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),6867,2022-04-22,2022-04-22,batch,73,73
+20220705,2022-07-05,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),5009,2022-04-22,2022-04-22,batch,74,74
+20220706,2022-07-06,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4696,2022-04-22,2022-04-22,batch,75,75
+20220707,2022-07-07,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4226,2022-04-22,2022-04-22,batch,76,76
+20220708,2022-07-08,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4215,2022-04-22,2022-04-22,batch,77,77
+20220709,2022-07-09,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4393,2022-04-22,2022-04-22,batch,78,78
+20220710,2022-07-10,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),5052,2022-04-22,2022-04-22,batch,79,79
+20220711,2022-07-11,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4503,2022-04-22,2022-04-22,batch,80,80
+20220712,2022-07-12,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4327,2022-04-22,2022-04-22,batch,81,81
+20220713,2022-07-13,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4005,2022-04-22,2022-04-22,batch,82,82
+20220714,2022-07-14,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3776,2022-04-22,2022-04-22,batch,83,83
+20220715,2022-07-15,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3526,2022-04-22,2022-04-22,batch,84,84
+20220716,2022-07-16,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3509,2022-04-22,2022-04-22,batch,85,85
+20220717,2022-07-17,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3708,2022-04-22,2022-04-22,batch,86,86
+20220718,2022-07-18,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3603,2022-04-22,2022-04-22,batch,87,87
+20220719,2022-07-19,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3444,2022-04-22,2022-04-22,batch,88,88
+20220720,2022-07-20,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3444,2022-04-22,2022-04-22,batch,89,89
+20220721,2022-07-21,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3212,2022-04-22,2022-04-22,batch,90,90
+20220722,2022-07-22,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3075,2022-04-22,2022-04-22,batch,91,91
+20220723,2022-07-23,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3306,2022-04-22,2022-04-22,batch,92,92
+20220724,2022-07-24,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3557,2022-04-22,2022-04-22,batch,93,93
+20220725,2022-07-25,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3351,2022-04-22,2022-04-22,batch,94,94
+20220726,2022-07-26,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3223,2022-04-22,2022-04-22,batch,95,95
+20220727,2022-07-27,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3059,2022-04-22,2022-04-22,batch,96,96
+20220728,2022-07-28,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),2784,2022-04-22,2022-04-22,batch,97,97
+20220729,2022-07-29,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),2658,2022-04-22,2022-04-22,batch,98,98
+20220730,2022-07-30,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),2713,2022-04-22,2022-04-22,batch,99,99
+20220731,2022-07-31,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3105,2022-04-22,2022-04-22,batch,100,100
+20220801,2022-08-01,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),2922,2022-04-22,2022-04-22,batch,101,101
+20220802,2022-08-02,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),2757,2022-04-22,2022-04-22,batch,102,102
+20220803,2022-08-03,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),4103,2022-04-22,2022-04-22,batch,103,103
+20220804,2022-08-04,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),2992,2022-04-22,2022-04-22,batch,104,104
+20220805,2022-08-05,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),3205,2022-04-22,2022-04-22,batch,105,105
+20220806,2022-08-06,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),2805,2022-04-22,2022-04-22,batch,106,106
+20220807,2022-08-07,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),2863,2022-04-22,2022-04-22,batch,107,107
+20220808,2022-08-08,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),2893,2022-04-22,2022-04-22,batch,108,108
+20220809,2022-08-09,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),2840,2022-04-22,2022-04-22,batch,109,109
+20220810,2022-08-10,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),2428,2022-04-22,2022-04-22,batch,110,110
+20220811,2022-08-11,TV004,66513484,en.wikipedia,en,Heartstopper_(TV_series),2416,2022-04-22,2022-04-22,batch,111,111
+20231027,2023-10-27,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),10203,2023-10-27,2023-12-15,weekly,0,-49
+20231028,2023-10-28,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),16606,2023-10-27,2023-12-15,weekly,1,-48
+20231029,2023-10-29,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),18319,2023-10-27,2023-12-15,weekly,2,-47
+20231030,2023-10-30,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),18559,2023-10-27,2023-12-15,weekly,3,-46
+20231031,2023-10-31,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),19499,2023-10-27,2023-12-15,weekly,4,-45
+20231101,2023-11-01,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),16598,2023-10-27,2023-12-15,weekly,5,-44
+20231102,2023-11-02,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),14603,2023-10-27,2023-12-15,weekly,6,-43
+20231103,2023-11-03,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),16055,2023-10-27,2023-12-15,weekly,7,-42
+20231104,2023-11-04,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),17958,2023-10-27,2023-12-15,weekly,8,-41
+20231105,2023-11-05,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),17148,2023-10-27,2023-12-15,weekly,9,-40
+20231106,2023-11-06,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),14272,2023-10-27,2023-12-15,weekly,10,-39
+20231107,2023-11-07,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),11046,2023-10-27,2023-12-15,weekly,11,-38
+20231108,2023-11-08,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),9806,2023-10-27,2023-12-15,weekly,12,-37
+20231109,2023-11-09,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),10157,2023-10-27,2023-12-15,weekly,13,-36
+20231110,2023-11-10,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),11252,2023-10-27,2023-12-15,weekly,14,-35
+20231111,2023-11-11,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),15328,2023-10-27,2023-12-15,weekly,15,-34
+20231112,2023-11-12,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),14832,2023-10-27,2023-12-15,weekly,16,-33
+20231113,2023-11-13,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),17835,2023-10-27,2023-12-15,weekly,17,-32
+20231114,2023-11-14,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),13462,2023-10-27,2023-12-15,weekly,18,-31
+20231115,2023-11-15,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),14311,2023-10-27,2023-12-15,weekly,19,-30
+20231116,2023-11-16,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),13527,2023-10-27,2023-12-15,weekly,20,-29
+20231117,2023-11-17,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),15238,2023-10-27,2023-12-15,weekly,21,-28
+20231118,2023-11-18,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),19623,2023-10-27,2023-12-15,weekly,22,-27
+20231119,2023-11-19,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),20796,2023-10-27,2023-12-15,weekly,23,-26
+20231120,2023-11-20,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),16911,2023-10-27,2023-12-15,weekly,24,-25
+20231121,2023-11-21,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),13376,2023-10-27,2023-12-15,weekly,25,-24
+20231122,2023-11-22,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),11889,2023-10-27,2023-12-15,weekly,26,-23
+20231123,2023-11-23,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),10532,2023-10-27,2023-12-15,weekly,27,-22
+20231124,2023-11-24,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),13034,2023-10-27,2023-12-15,weekly,28,-21
+20231125,2023-11-25,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),15376,2023-10-27,2023-12-15,weekly,29,-20
+20231126,2023-11-26,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),17489,2023-10-27,2023-12-15,weekly,30,-19
+20231127,2023-11-27,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),15590,2023-10-27,2023-12-15,weekly,31,-18
+20231128,2023-11-28,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),11745,2023-10-27,2023-12-15,weekly,32,-17
+20231129,2023-11-29,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),10653,2023-10-27,2023-12-15,weekly,33,-16
+20231130,2023-11-30,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),9143,2023-10-27,2023-12-15,weekly,34,-15
+20231201,2023-12-01,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),11210,2023-10-27,2023-12-15,weekly,35,-14
+20231202,2023-12-02,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),13828,2023-10-27,2023-12-15,weekly,36,-13
+20231203,2023-12-03,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),16369,2023-10-27,2023-12-15,weekly,37,-12
+20231204,2023-12-04,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),13083,2023-10-27,2023-12-15,weekly,38,-11
+20231205,2023-12-05,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),11370,2023-10-27,2023-12-15,weekly,39,-10
+20231206,2023-12-06,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),11113,2023-10-27,2023-12-15,weekly,40,-9
+20231207,2023-12-07,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),14361,2023-10-27,2023-12-15,weekly,41,-8
+20231208,2023-12-08,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),13907,2023-10-27,2023-12-15,weekly,42,-7
+20231209,2023-12-09,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),16037,2023-10-27,2023-12-15,weekly,43,-6
+20231210,2023-12-10,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),16436,2023-10-27,2023-12-15,weekly,44,-5
+20231211,2023-12-11,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),16258,2023-10-27,2023-12-15,weekly,45,-4
+20231212,2023-12-12,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),14129,2023-10-27,2023-12-15,weekly,46,-3
+20231213,2023-12-13,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),15529,2023-10-27,2023-12-15,weekly,47,-2
+20231214,2023-12-14,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),14016,2023-10-27,2023-12-15,weekly,48,-1
+20231215,2023-12-15,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),16187,2023-10-27,2023-12-15,weekly,49,0
+20231216,2023-12-16,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),24499,2023-10-27,2023-12-15,weekly,50,1
+20231217,2023-12-17,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),22606,2023-10-27,2023-12-15,weekly,51,2
+20231218,2023-12-18,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),19670,2023-10-27,2023-12-15,weekly,52,3
+20231219,2023-12-19,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),15128,2023-10-27,2023-12-15,weekly,53,4
+20231220,2023-12-20,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),13273,2023-10-27,2023-12-15,weekly,54,5
+20231221,2023-12-21,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),14416,2023-10-27,2023-12-15,weekly,55,6
+20231222,2023-12-22,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),16685,2023-10-27,2023-12-15,weekly,56,7
+20231223,2023-12-23,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),12920,2023-10-27,2023-12-15,weekly,57,8
+20231224,2023-12-24,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),11489,2023-10-27,2023-12-15,weekly,58,9
+20231225,2023-12-25,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),9877,2023-10-27,2023-12-15,weekly,59,10
+20231226,2023-12-26,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),11855,2023-10-27,2023-12-15,weekly,60,11
+20231227,2023-12-27,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),12048,2023-10-27,2023-12-15,weekly,61,12
+20231228,2023-12-28,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),12978,2023-10-27,2023-12-15,weekly,62,13
+20231229,2023-12-29,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),10663,2023-10-27,2023-12-15,weekly,63,14
+20231230,2023-12-30,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),10427,2023-10-27,2023-12-15,weekly,64,15
+20231231,2023-12-31,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),8703,2023-10-27,2023-12-15,weekly,65,16
+20240101,2024-01-01,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),9184,2023-10-27,2023-12-15,weekly,66,17
+20240102,2024-01-02,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),9559,2023-10-27,2023-12-15,weekly,67,18
+20240103,2024-01-03,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),9748,2023-10-27,2023-12-15,weekly,68,19
+20240104,2024-01-04,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),8872,2023-10-27,2023-12-15,weekly,69,20
+20240105,2024-01-05,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),8070,2023-10-27,2023-12-15,weekly,70,21
+20240106,2024-01-06,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),9269,2023-10-27,2023-12-15,weekly,71,22
+20240107,2024-01-07,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),10442,2023-10-27,2023-12-15,weekly,72,23
+20240108,2024-01-08,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),14969,2023-10-27,2023-12-15,weekly,73,24
+20240109,2024-01-09,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),9854,2023-10-27,2023-12-15,weekly,74,25
+20240110,2024-01-10,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),8915,2023-10-27,2023-12-15,weekly,75,26
+20240111,2024-01-11,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),7412,2023-10-27,2023-12-15,weekly,76,27
+20240112,2024-01-12,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),6885,2023-10-27,2023-12-15,weekly,77,28
+20240113,2024-01-13,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),8071,2023-10-27,2023-12-15,weekly,78,29
+20240114,2024-01-14,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),8282,2023-10-27,2023-12-15,weekly,79,30
+20240115,2024-01-15,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),17690,2023-10-27,2023-12-15,weekly,80,31
+20240116,2024-01-16,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),10936,2023-10-27,2023-12-15,weekly,81,32
+20240117,2024-01-17,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),8492,2023-10-27,2023-12-15,weekly,82,33
+20240118,2024-01-18,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),7470,2023-10-27,2023-12-15,weekly,83,34
+20240119,2024-01-19,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),6810,2023-10-27,2023-12-15,weekly,84,35
+20240120,2024-01-20,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),7390,2023-10-27,2023-12-15,weekly,85,36
+20240121,2024-01-21,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),7459,2023-10-27,2023-12-15,weekly,86,37
+20240122,2024-01-22,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),6484,2023-10-27,2023-12-15,weekly,87,38
+20240123,2024-01-23,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),5569,2023-10-27,2023-12-15,weekly,88,39
+20240124,2024-01-24,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),5164,2023-10-27,2023-12-15,weekly,89,40
+20240125,2024-01-25,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),4953,2023-10-27,2023-12-15,weekly,90,41
+20240126,2024-01-26,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),4516,2023-10-27,2023-12-15,weekly,91,42
+20240127,2024-01-27,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),4931,2023-10-27,2023-12-15,weekly,92,43
+20240128,2024-01-28,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),5660,2023-10-27,2023-12-15,weekly,93,44
+20240129,2024-01-29,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),4514,2023-10-27,2023-12-15,weekly,94,45
+20240130,2024-01-30,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),4119,2023-10-27,2023-12-15,weekly,95,46
+20240131,2024-01-31,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),3829,2023-10-27,2023-12-15,weekly,96,47
+20240201,2024-02-01,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),3478,2023-10-27,2023-12-15,weekly,97,48
+20240202,2024-02-02,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),3790,2023-10-27,2023-12-15,weekly,98,49
+20240203,2024-02-03,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),4987,2023-10-27,2023-12-15,weekly,99,50
+20240204,2024-02-04,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),6423,2023-10-27,2023-12-15,weekly,100,51
+20240205,2024-02-05,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),4508,2023-10-27,2023-12-15,weekly,101,52
+20240206,2024-02-06,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),4248,2023-10-27,2023-12-15,weekly,102,53
+20240207,2024-02-07,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),4036,2023-10-27,2023-12-15,weekly,103,54
+20240208,2024-02-08,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),3599,2023-10-27,2023-12-15,weekly,104,55
+20240209,2024-02-09,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),3228,2023-10-27,2023-12-15,weekly,105,56
+20240210,2024-02-10,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),3597,2023-10-27,2023-12-15,weekly,106,57
+20240211,2024-02-11,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),3818,2023-10-27,2023-12-15,weekly,107,58
+20240212,2024-02-12,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),3328,2023-10-27,2023-12-15,weekly,108,59
+20240213,2024-02-13,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),3219,2023-10-27,2023-12-15,weekly,109,60
+20240214,2024-02-14,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),3009,2023-10-27,2023-12-15,weekly,110,61
+20240215,2024-02-15,TV003,71274960,en.wikipedia,en,Fellow_Travelers_(miniseries),2921,2023-10-27,2023-12-15,weekly,111,62
+20251128,2025-11-28,TV001,81495353,en.wikipedia,en,Heated_Rivalry,59881,2025-11-28,2025-12-26,"two episodes, then weekly",0,-28
+20251129,2025-11-29,TV001,81495353,en.wikipedia,en,Heated_Rivalry,112581,2025-11-28,2025-12-26,"two episodes, then weekly",1,-27
+20251130,2025-11-30,TV001,81495353,en.wikipedia,en,Heated_Rivalry,117529,2025-11-28,2025-12-26,"two episodes, then weekly",2,-26
+20251201,2025-12-01,TV001,81495353,en.wikipedia,en,Heated_Rivalry,102610,2025-11-28,2025-12-26,"two episodes, then weekly",3,-25
+20251202,2025-12-02,TV001,81495353,en.wikipedia,en,Heated_Rivalry,86130,2025-11-28,2025-12-26,"two episodes, then weekly",4,-24
+20251203,2025-12-03,TV001,81495353,en.wikipedia,en,Heated_Rivalry,72656,2025-11-28,2025-12-26,"two episodes, then weekly",5,-23
+20251204,2025-12-04,TV001,81495353,en.wikipedia,en,Heated_Rivalry,66548,2025-11-28,2025-12-26,"two episodes, then weekly",6,-22
+20251205,2025-12-05,TV001,81495353,en.wikipedia,en,Heated_Rivalry,93001,2025-11-28,2025-12-26,"two episodes, then weekly",7,-21
+20251206,2025-12-06,TV001,81495353,en.wikipedia,en,Heated_Rivalry,96754,2025-11-28,2025-12-26,"two episodes, then weekly",8,-20
+20251207,2025-12-07,TV001,81495353,en.wikipedia,en,Heated_Rivalry,86487,2025-11-28,2025-12-26,"two episodes, then weekly",9,-19
+20251208,2025-12-08,TV001,81495353,en.wikipedia,en,Heated_Rivalry,73242,2025-11-28,2025-12-26,"two episodes, then weekly",10,-18
+20251209,2025-12-09,TV001,81495353,en.wikipedia,en,Heated_Rivalry,62997,2025-11-28,2025-12-26,"two episodes, then weekly",11,-17
+20251210,2025-12-10,TV001,81495353,en.wikipedia,en,Heated_Rivalry,54645,2025-11-28,2025-12-26,"two episodes, then weekly",12,-16
+20251211,2025-12-11,TV001,81495353,en.wikipedia,en,Heated_Rivalry,50661,2025-11-28,2025-12-26,"two episodes, then weekly",13,-15
+20251212,2025-12-12,TV001,81495353,en.wikipedia,en,Heated_Rivalry,85033,2025-11-28,2025-12-26,"two episodes, then weekly",14,-14
+20251213,2025-12-13,TV001,81495353,en.wikipedia,en,Heated_Rivalry,97829,2025-11-28,2025-12-26,"two episodes, then weekly",15,-13
+20251214,2025-12-14,TV001,81495353,en.wikipedia,en,Heated_Rivalry,87549,2025-11-28,2025-12-26,"two episodes, then weekly",16,-12
+20251215,2025-12-15,TV001,81495353,en.wikipedia,en,Heated_Rivalry,73449,2025-11-28,2025-12-26,"two episodes, then weekly",17,-11
+20251216,2025-12-16,TV001,81495353,en.wikipedia,en,Heated_Rivalry,63931,2025-11-28,2025-12-26,"two episodes, then weekly",18,-10
+20251217,2025-12-17,TV001,81495353,en.wikipedia,en,Heated_Rivalry,59519,2025-11-28,2025-12-26,"two episodes, then weekly",19,-9
+20251218,2025-12-18,TV001,81495353,en.wikipedia,en,Heated_Rivalry,60453,2025-11-28,2025-12-26,"two episodes, then weekly",20,-8
+20251219,2025-12-19,TV001,81495353,en.wikipedia,en,Heated_Rivalry,97011,2025-11-28,2025-12-26,"two episodes, then weekly",21,-7
+20251220,2025-12-20,TV001,81495353,en.wikipedia,en,Heated_Rivalry,110038,2025-11-28,2025-12-26,"two episodes, then weekly",22,-6
+20251221,2025-12-21,TV001,81495353,en.wikipedia,en,Heated_Rivalry,108021,2025-11-28,2025-12-26,"two episodes, then weekly",23,-5
+20251222,2025-12-22,TV001,81495353,en.wikipedia,en,Heated_Rivalry,103234,2025-11-28,2025-12-26,"two episodes, then weekly",24,-4
+20251223,2025-12-23,TV001,81495353,en.wikipedia,en,Heated_Rivalry,98838,2025-11-28,2025-12-26,"two episodes, then weekly",25,-3
+20251224,2025-12-24,TV001,81495353,en.wikipedia,en,Heated_Rivalry,92089,2025-11-28,2025-12-26,"two episodes, then weekly",26,-2
+20251225,2025-12-25,TV001,81495353,en.wikipedia,en,Heated_Rivalry,80288,2025-11-28,2025-12-26,"two episodes, then weekly",27,-1
+20251226,2025-12-26,TV001,81495353,en.wikipedia,en,Heated_Rivalry,137599,2025-11-28,2025-12-26,"two episodes, then weekly",28,0
+20251227,2025-12-27,TV001,81495353,en.wikipedia,en,Heated_Rivalry,144370,2025-11-28,2025-12-26,"two episodes, then weekly",29,1
+20251228,2025-12-28,TV001,81495353,en.wikipedia,en,Heated_Rivalry,124727,2025-11-28,2025-12-26,"two episodes, then weekly",30,2
+20251229,2025-12-29,TV001,81495353,en.wikipedia,en,Heated_Rivalry,112983,2025-11-28,2025-12-26,"two episodes, then weekly",31,3
+20251230,2025-12-30,TV001,81495353,en.wikipedia,en,Heated_Rivalry,101743,2025-11-28,2025-12-26,"two episodes, then weekly",32,4
+20251231,2025-12-31,TV001,81495353,en.wikipedia,en,Heated_Rivalry,88344,2025-11-28,2025-12-26,"two episodes, then weekly",33,5
+20260101,2026-01-01,TV001,81495353,en.wikipedia,en,Heated_Rivalry,82655,2025-11-28,2025-12-26,"two episodes, then weekly",34,6
+20260102,2026-01-02,TV001,81495353,en.wikipedia,en,Heated_Rivalry,89346,2025-11-28,2025-12-26,"two episodes, then weekly",35,7
+20260103,2026-01-03,TV001,81495353,en.wikipedia,en,Heated_Rivalry,83156,2025-11-28,2025-12-26,"two episodes, then weekly",36,8
+20260104,2026-01-04,TV001,81495353,en.wikipedia,en,Heated_Rivalry,83076,2025-11-28,2025-12-26,"two episodes, then weekly",37,9
+20260105,2026-01-05,TV001,81495353,en.wikipedia,en,Heated_Rivalry,83934,2025-11-28,2025-12-26,"two episodes, then weekly",38,10
+20260106,2026-01-06,TV001,81495353,en.wikipedia,en,Heated_Rivalry,81012,2025-11-28,2025-12-26,"two episodes, then weekly",39,11
+20260107,2026-01-07,TV001,81495353,en.wikipedia,en,Heated_Rivalry,84548,2025-11-28,2025-12-26,"two episodes, then weekly",40,12
+20260108,2026-01-08,TV001,81495353,en.wikipedia,en,Heated_Rivalry,103924,2025-11-28,2025-12-26,"two episodes, then weekly",41,13
+20260109,2026-01-09,TV001,81495353,en.wikipedia,en,Heated_Rivalry,99507,2025-11-28,2025-12-26,"two episodes, then weekly",42,14
+20260110,2026-01-10,TV001,81495353,en.wikipedia,en,Heated_Rivalry,115513,2025-11-28,2025-12-26,"two episodes, then weekly",43,15
+20260111,2026-01-11,TV001,81495353,en.wikipedia,en,Heated_Rivalry,120367,2025-11-28,2025-12-26,"two episodes, then weekly",44,16
+20260112,2026-01-12,TV001,81495353,en.wikipedia,en,Heated_Rivalry,167226,2025-11-28,2025-12-26,"two episodes, then weekly",45,17
+20260113,2026-01-13,TV001,81495353,en.wikipedia,en,Heated_Rivalry,136735,2025-11-28,2025-12-26,"two episodes, then weekly",46,18
+20260114,2026-01-14,TV001,81495353,en.wikipedia,en,Heated_Rivalry,122262,2025-11-28,2025-12-26,"two episodes, then weekly",47,19
+20260115,2026-01-15,TV001,81495353,en.wikipedia,en,Heated_Rivalry,104320,2025-11-28,2025-12-26,"two episodes, then weekly",48,20
+20260116,2026-01-16,TV001,81495353,en.wikipedia,en,Heated_Rivalry,98786,2025-11-28,2025-12-26,"two episodes, then weekly",49,21
+20260117,2026-01-17,TV001,81495353,en.wikipedia,en,Heated_Rivalry,100071,2025-11-28,2025-12-26,"two episodes, then weekly",50,22
+20260118,2026-01-18,TV001,81495353,en.wikipedia,en,Heated_Rivalry,106826,2025-11-28,2025-12-26,"two episodes, then weekly",51,23
+20260119,2026-01-19,TV001,81495353,en.wikipedia,en,Heated_Rivalry,94608,2025-11-28,2025-12-26,"two episodes, then weekly",52,24
+20260120,2026-01-20,TV001,81495353,en.wikipedia,en,Heated_Rivalry,81016,2025-11-28,2025-12-26,"two episodes, then weekly",53,25
+20260121,2026-01-21,TV001,81495353,en.wikipedia,en,Heated_Rivalry,69640,2025-11-28,2025-12-26,"two episodes, then weekly",54,26
+20260122,2026-01-22,TV001,81495353,en.wikipedia,en,Heated_Rivalry,66063,2025-11-28,2025-12-26,"two episodes, then weekly",55,27
+20260123,2026-01-23,TV001,81495353,en.wikipedia,en,Heated_Rivalry,68369,2025-11-28,2025-12-26,"two episodes, then weekly",56,28
+20260124,2026-01-24,TV001,81495353,en.wikipedia,en,Heated_Rivalry,69494,2025-11-28,2025-12-26,"two episodes, then weekly",57,29
+20260125,2026-01-25,TV001,81495353,en.wikipedia,en,Heated_Rivalry,74004,2025-11-28,2025-12-26,"two episodes, then weekly",58,30
+20260126,2026-01-26,TV001,81495353,en.wikipedia,en,Heated_Rivalry,73516,2025-11-28,2025-12-26,"two episodes, then weekly",59,31
+20260127,2026-01-27,TV001,81495353,en.wikipedia,en,Heated_Rivalry,62425,2025-11-28,2025-12-26,"two episodes, then weekly",60,32
+20260128,2026-01-28,TV001,81495353,en.wikipedia,en,Heated_Rivalry,56303,2025-11-28,2025-12-26,"two episodes, then weekly",61,33
+20260129,2026-01-29,TV001,81495353,en.wikipedia,en,Heated_Rivalry,51316,2025-11-28,2025-12-26,"two episodes, then weekly",62,34
+20260130,2026-01-30,TV001,81495353,en.wikipedia,en,Heated_Rivalry,63180,2025-11-28,2025-12-26,"two episodes, then weekly",63,35
+20260131,2026-01-31,TV001,81495353,en.wikipedia,en,Heated_Rivalry,56642,2025-11-28,2025-12-26,"two episodes, then weekly",64,36
+20260201,2026-02-01,TV001,81495353,en.wikipedia,en,Heated_Rivalry,60607,2025-11-28,2025-12-26,"two episodes, then weekly",65,37
+20260202,2026-02-02,TV001,81495353,en.wikipedia,en,Heated_Rivalry,46212,2025-11-28,2025-12-26,"two episodes, then weekly",66,38
+20260203,2026-02-03,TV001,81495353,en.wikipedia,en,Heated_Rivalry,40788,2025-11-28,2025-12-26,"two episodes, then weekly",67,39
+20260204,2026-02-04,TV001,81495353,en.wikipedia,en,Heated_Rivalry,38422,2025-11-28,2025-12-26,"two episodes, then weekly",68,40
+20260205,2026-02-05,TV001,81495353,en.wikipedia,en,Heated_Rivalry,37258,2025-11-28,2025-12-26,"two episodes, then weekly",69,41
+20260206,2026-02-06,TV001,81495353,en.wikipedia,en,Heated_Rivalry,40334,2025-11-28,2025-12-26,"two episodes, then weekly",70,42
+20260207,2026-02-07,TV001,81495353,en.wikipedia,en,Heated_Rivalry,44227,2025-11-28,2025-12-26,"two episodes, then weekly",71,43
+20260208,2026-02-08,TV001,81495353,en.wikipedia,en,Heated_Rivalry,49065,2025-11-28,2025-12-26,"two episodes, then weekly",72,44
+20260209,2026-02-09,TV001,81495353,en.wikipedia,en,Heated_Rivalry,34661,2025-11-28,2025-12-26,"two episodes, then weekly",73,45
+20260210,2026-02-10,TV001,81495353,en.wikipedia,en,Heated_Rivalry,32947,2025-11-28,2025-12-26,"two episodes, then weekly",74,46
+20260211,2026-02-11,TV001,81495353,en.wikipedia,en,Heated_Rivalry,30990,2025-11-28,2025-12-26,"two episodes, then weekly",75,47
+20260212,2026-02-12,TV001,81495353,en.wikipedia,en,Heated_Rivalry,29178,2025-11-28,2025-12-26,"two episodes, then weekly",76,48
+20260213,2026-02-13,TV001,81495353,en.wikipedia,en,Heated_Rivalry,33498,2025-11-28,2025-12-26,"two episodes, then weekly",77,49
+20260214,2026-02-14,TV001,81495353,en.wikipedia,en,Heated_Rivalry,35973,2025-11-28,2025-12-26,"two episodes, then weekly",78,50
+20260215,2026-02-15,TV001,81495353,en.wikipedia,en,Heated_Rivalry,39408,2025-11-28,2025-12-26,"two episodes, then weekly",79,51
+20260216,2026-02-16,TV001,81495353,en.wikipedia,en,Heated_Rivalry,33697,2025-11-28,2025-12-26,"two episodes, then weekly",80,52
+20260217,2026-02-17,TV001,81495353,en.wikipedia,en,Heated_Rivalry,29789,2025-11-28,2025-12-26,"two episodes, then weekly",81,53
+20260218,2026-02-18,TV001,81495353,en.wikipedia,en,Heated_Rivalry,28496,2025-11-28,2025-12-26,"two episodes, then weekly",82,54
+20260219,2026-02-19,TV001,81495353,en.wikipedia,en,Heated_Rivalry,26213,2025-11-28,2025-12-26,"two episodes, then weekly",83,55
+20260220,2026-02-20,TV001,81495353,en.wikipedia,en,Heated_Rivalry,27254,2025-11-28,2025-12-26,"two episodes, then weekly",84,56
+20260221,2026-02-21,TV001,81495353,en.wikipedia,en,Heated_Rivalry,36349,2025-11-28,2025-12-26,"two episodes, then weekly",85,57
+20260222,2026-02-22,TV001,81495353,en.wikipedia,en,Heated_Rivalry,35638,2025-11-28,2025-12-26,"two episodes, then weekly",86,58
+20260223,2026-02-23,TV001,81495353,en.wikipedia,en,Heated_Rivalry,30748,2025-11-28,2025-12-26,"two episodes, then weekly",87,59
+20260224,2026-02-24,TV001,81495353,en.wikipedia,en,Heated_Rivalry,27271,2025-11-28,2025-12-26,"two episodes, then weekly",88,60
+20260225,2026-02-25,TV001,81495353,en.wikipedia,en,Heated_Rivalry,28028,2025-11-28,2025-12-26,"two episodes, then weekly",89,61
+20260226,2026-02-26,TV001,81495353,en.wikipedia,en,Heated_Rivalry,27565,2025-11-28,2025-12-26,"two episodes, then weekly",90,62
+20260227,2026-02-27,TV001,81495353,en.wikipedia,en,Heated_Rivalry,28793,2025-11-28,2025-12-26,"two episodes, then weekly",91,63
+20260228,2026-02-28,TV001,81495353,en.wikipedia,en,Heated_Rivalry,27318,2025-11-28,2025-12-26,"two episodes, then weekly",92,64
+20260301,2026-03-01,TV001,81495353,en.wikipedia,en,Heated_Rivalry,92749,2025-11-28,2025-12-26,"two episodes, then weekly",93,65
+20260302,2026-03-02,TV001,81495353,en.wikipedia,en,Heated_Rivalry,52418,2025-11-28,2025-12-26,"two episodes, then weekly",94,66
+20260303,2026-03-03,TV001,81495353,en.wikipedia,en,Heated_Rivalry,30900,2025-11-28,2025-12-26,"two episodes, then weekly",95,67
+20260304,2026-03-04,TV001,81495353,en.wikipedia,en,Heated_Rivalry,27778,2025-11-28,2025-12-26,"two episodes, then weekly",96,68
+20260305,2026-03-05,TV001,81495353,en.wikipedia,en,Heated_Rivalry,21929,2025-11-28,2025-12-26,"two episodes, then weekly",97,69
+20260306,2026-03-06,TV001,81495353,en.wikipedia,en,Heated_Rivalry,22697,2025-11-28,2025-12-26,"two episodes, then weekly",98,70
+20260307,2026-03-07,TV001,81495353,en.wikipedia,en,Heated_Rivalry,22925,2025-11-28,2025-12-26,"two episodes, then weekly",99,71
+20260308,2026-03-08,TV001,81495353,en.wikipedia,en,Heated_Rivalry,25787,2025-11-28,2025-12-26,"two episodes, then weekly",100,72
+20260309,2026-03-09,TV001,81495353,en.wikipedia,en,Heated_Rivalry,19852,2025-11-28,2025-12-26,"two episodes, then weekly",101,73
+20260310,2026-03-10,TV001,81495353,en.wikipedia,en,Heated_Rivalry,18509,2025-11-28,2025-12-26,"two episodes, then weekly",102,74
+20260311,2026-03-11,TV001,81495353,en.wikipedia,en,Heated_Rivalry,16436,2025-11-28,2025-12-26,"two episodes, then weekly",103,75
+20260312,2026-03-12,TV001,81495353,en.wikipedia,en,Heated_Rivalry,15024,2025-11-28,2025-12-26,"two episodes, then weekly",104,76
+20260313,2026-03-13,TV001,81495353,en.wikipedia,en,Heated_Rivalry,15873,2025-11-28,2025-12-26,"two episodes, then weekly",105,77
+20260314,2026-03-14,TV001,81495353,en.wikipedia,en,Heated_Rivalry,16758,2025-11-28,2025-12-26,"two episodes, then weekly",106,78
+20260315,2026-03-15,TV001,81495353,en.wikipedia,en,Heated_Rivalry,18464,2025-11-28,2025-12-26,"two episodes, then weekly",107,79
+20260316,2026-03-16,TV001,81495353,en.wikipedia,en,Heated_Rivalry,21256,2025-11-28,2025-12-26,"two episodes, then weekly",108,80
+20260317,2026-03-17,TV001,81495353,en.wikipedia,en,Heated_Rivalry,18654,2025-11-28,2025-12-26,"two episodes, then weekly",109,81
+20260318,2026-03-18,TV001,81495353,en.wikipedia,en,Heated_Rivalry,15516,2025-11-28,2025-12-26,"two episodes, then weekly",110,82
+20260319,2026-03-19,TV001,81495353,en.wikipedia,en,Heated_Rivalry,13677,2025-11-28,2025-12-26,"two episodes, then weekly",111,83
+20260513,2026-05-13,TV002,78044637,en.wikipedia,en,Off_Campus,77047,2026-05-13,2026-05-13,batch,0,0
+20260514,2026-05-14,TV002,78044637,en.wikipedia,en,Off_Campus,127542,2026-05-13,2026-05-13,batch,1,1
+20260515,2026-05-15,TV002,78044637,en.wikipedia,en,Off_Campus,126765,2026-05-13,2026-05-13,batch,2,2
+20260516,2026-05-16,TV002,78044637,en.wikipedia,en,Off_Campus,128723,2026-05-13,2026-05-13,batch,3,3
+20260517,2026-05-17,TV002,78044637,en.wikipedia,en,Off_Campus,141121,2026-05-13,2026-05-13,batch,4,4
+20260518,2026-05-18,TV002,78044637,en.wikipedia,en,Off_Campus,130476,2026-05-13,2026-05-13,batch,5,5
+20260519,2026-05-19,TV002,78044637,en.wikipedia,en,Off_Campus,121969,2026-05-13,2026-05-13,batch,6,6
+20260520,2026-05-20,TV002,78044637,en.wikipedia,en,Off_Campus,113808,2026-05-13,2026-05-13,batch,7,7
+20260521,2026-05-21,TV002,78044637,en.wikipedia,en,Off_Campus,97324,2026-05-13,2026-05-13,batch,8,8
+20260522,2026-05-22,TV002,78044637,en.wikipedia,en,Off_Campus,92526,2026-05-13,2026-05-13,batch,9,9
+20260523,2026-05-23,TV002,78044637,en.wikipedia,en,Off_Campus,103733,2026-05-13,2026-05-13,batch,10,10
+20260524,2026-05-24,TV002,78044637,en.wikipedia,en,Off_Campus,105270,2026-05-13,2026-05-13,batch,11,11
+20260525,2026-05-25,TV002,78044637,en.wikipedia,en,Off_Campus,99475,2026-05-13,2026-05-13,batch,12,12
+20260526,2026-05-26,TV002,78044637,en.wikipedia,en,Off_Campus,85742,2026-05-13,2026-05-13,batch,13,13
+20260527,2026-05-27,TV002,78044637,en.wikipedia,en,Off_Campus,78293,2026-05-13,2026-05-13,batch,14,14
+20260528,2026-05-28,TV002,78044637,en.wikipedia,en,Off_Campus,77785,2026-05-13,2026-05-13,batch,15,15
+20260529,2026-05-29,TV002,78044637,en.wikipedia,en,Off_Campus,73287,2026-05-13,2026-05-13,batch,16,16
+20260530,2026-05-30,TV002,78044637,en.wikipedia,en,Off_Campus,71060,2026-05-13,2026-05-13,batch,17,17
+20260531,2026-05-31,TV002,78044637,en.wikipedia,en,Off_Campus,75464,2026-05-13,2026-05-13,batch,18,18
+20260601,2026-06-01,TV002,78044637,en.wikipedia,en,Off_Campus,65673,2026-05-13,2026-05-13,batch,19,19
+20260602,2026-06-02,TV002,78044637,en.wikipedia,en,Off_Campus,64934,2026-05-13,2026-05-13,batch,20,20
+20260603,2026-06-03,TV002,78044637,en.wikipedia,en,Off_Campus,61176,2026-05-13,2026-05-13,batch,21,21
+20260604,2026-06-04,TV002,78044637,en.wikipedia,en,Off_Campus,56921,2026-05-13,2026-05-13,batch,22,22
+20260605,2026-06-05,TV002,78044637,en.wikipedia,en,Off_Campus,56464,2026-05-13,2026-05-13,batch,23,23
+20260606,2026-06-06,TV002,78044637,en.wikipedia,en,Off_Campus,59191,2026-05-13,2026-05-13,batch,24,24
+20260607,2026-06-07,TV002,78044637,en.wikipedia,en,Off_Campus,63314,2026-05-13,2026-05-13,batch,25,25
+20260608,2026-06-08,TV002,78044637,en.wikipedia,en,Off_Campus,67429,2026-05-13,2026-05-13,batch,26,26
+20260609,2026-06-09,TV002,78044637,en.wikipedia,en,Off_Campus,61221,2026-05-13,2026-05-13,batch,27,27
+20260610,2026-06-10,TV002,78044637,en.wikipedia,en,Off_Campus,57338,2026-05-13,2026-05-13,batch,28,28
+20260611,2026-06-11,TV002,78044637,en.wikipedia,en,Off_Campus,54918,2026-05-13,2026-05-13,batch,29,29
+20260612,2026-06-12,TV002,78044637,en.wikipedia,en,Off_Campus,53958,2026-05-13,2026-05-13,batch,30,30
+20260613,2026-06-13,TV002,78044637,en.wikipedia,en,Off_Campus,54349,2026-05-13,2026-05-13,batch,31,31
+20260614,2026-06-14,TV002,78044637,en.wikipedia,en,Off_Campus,57050,2026-05-13,2026-05-13,batch,32,32
+20260615,2026-06-15,TV002,78044637,en.wikipedia,en,Off_Campus,52995,2026-05-13,2026-05-13,batch,33,33
+20260616,2026-06-16,TV002,78044637,en.wikipedia,en,Off_Campus,50963,2026-05-13,2026-05-13,batch,34,34
+20260617,2026-06-17,TV002,78044637,en.wikipedia,en,Off_Campus,45812,2026-05-13,2026-05-13,batch,35,35
+20260618,2026-06-18,TV002,78044637,en.wikipedia,en,Off_Campus,42559,2026-05-13,2026-05-13,batch,36,36
+20260619,2026-06-19,TV002,78044637,en.wikipedia,en,Off_Campus,40855,2026-05-13,2026-05-13,batch,37,37
+20260620,2026-06-20,TV002,78044637,en.wikipedia,en,Off_Campus,38480,2026-05-13,2026-05-13,batch,38,38
+20260621,2026-06-21,TV002,78044637,en.wikipedia,en,Off_Campus,32275,2026-05-13,2026-05-13,batch,39,39
+20260622,2026-06-22,TV002,78044637,en.wikipedia,en,Off_Campus,31648,2026-05-13,2026-05-13,batch,40,40
+20260623,2026-06-23,TV002,78044637,en.wikipedia,en,Off_Campus,32822,2026-05-13,2026-05-13,batch,41,41
+20260624,2026-06-24,TV002,78044637,en.wikipedia,en,Off_Campus,27698,2026-05-13,2026-05-13,batch,42,42
+20260625,2026-06-25,TV002,78044637,en.wikipedia,en,Off_Campus,26473,2026-05-13,2026-05-13,batch,43,43
+20260626,2026-06-26,TV002,78044637,en.wikipedia,en,Off_Campus,26087,2026-05-13,2026-05-13,batch,44,44
+20260627,2026-06-27,TV002,78044637,en.wikipedia,en,Off_Campus,26489,2026-05-13,2026-05-13,batch,45,45
+20260628,2026-06-28,TV002,78044637,en.wikipedia,en,Off_Campus,29175,2026-05-13,2026-05-13,batch,46,46
+20260629,2026-06-29,TV002,78044637,en.wikipedia,en,Off_Campus,26268,2026-05-13,2026-05-13,batch,47,47
+20260630,2026-06-30,TV002,78044637,en.wikipedia,en,Off_Campus,23698,2026-05-13,2026-05-13,batch,48,48
+20260701,2026-07-01,TV002,78044637,en.wikipedia,en,Off_Campus,22171,2026-05-13,2026-05-13,batch,49,49
+20260702,2026-07-02,TV002,78044637,en.wikipedia,en,Off_Campus,20992,2026-05-13,2026-05-13,batch,50,50
+20260703,2026-07-03,TV002,78044637,en.wikipedia,en,Off_Campus,19360,2026-05-13,2026-05-13,batch,51,51
+20260704,2026-07-04,TV002,78044637,en.wikipedia,en,Off_Campus,17421,2026-05-13,2026-05-13,batch,52,52
+20260705,2026-07-05,TV002,78044637,en.wikipedia,en,Off_Campus,19172,2026-05-13,2026-05-13,batch,53,53
+20260706,2026-07-06,TV002,78044637,en.wikipedia,en,Off_Campus,17572,2026-05-13,2026-05-13,batch,54,54
+20260707,2026-07-07,TV002,78044637,en.wikipedia,en,Off_Campus,16613,2026-05-13,2026-05-13,batch,55,55
+20260708,2026-07-08,TV002,78044637,en.wikipedia,en,Off_Campus,15867,2026-05-13,2026-05-13,batch,56,56
+20260709,2026-07-09,TV002,78044637,en.wikipedia,en,Off_Campus,16293,2026-05-13,2026-05-13,batch,57,57
+20260710,2026-07-10,TV002,78044637,en.wikipedia,en,Off_Campus,16685,2026-05-13,2026-05-13,batch,58,58
+20260711,2026-07-11,TV002,78044637,en.wikipedia,en,Off_Campus,16439,2026-05-13,2026-05-13,batch,59,59
+20260712,2026-07-12,TV002,78044637,en.wikipedia,en,Off_Campus,16658,2026-05-13,2026-05-13,batch,60,60
+20260713,2026-07-13,TV002,78044637,en.wikipedia,en,Off_Campus,16185,2026-05-13,2026-05-13,batch,61,61
+20260714,2026-07-14,TV002,78044637,en.wikipedia,en,Off_Campus,14832,2026-05-13,2026-05-13,batch,62,62
+20260715,2026-07-15,TV002,78044637,en.wikipedia,en,Off_Campus,13687,2026-05-13,2026-05-13,batch,63,63
+20260716,2026-07-16,TV002,78044637,en.wikipedia,en,Off_Campus,13072,2026-05-13,2026-05-13,batch,64,64
+20260717,2026-07-17,TV002,78044637,en.wikipedia,en,Off_Campus,14093,2026-05-13,2026-05-13,batch,65,65
+20260718,2026-07-18,TV002,78044637,en.wikipedia,en,Off_Campus,14702,2026-05-13,2026-05-13,batch,66,66
+20260719,2026-07-19,TV002,78044637,en.wikipedia,en,Off_Campus,14324,2026-05-13,2026-05-13,batch,67,67
+20260720,2026-07-20,TV002,78044637,en.wikipedia,en,Off_Campus,12986,2026-05-13,2026-05-13,batch,68,68
+20260721,2026-07-21,TV002,78044637,en.wikipedia,en,Off_Campus,11302,2026-05-13,2026-05-13,batch,69,69
+20260722,2026-07-22,TV002,78044637,en.wikipedia,en,Off_Campus,10703,2026-05-13,2026-05-13,batch,70,70
+20260723,2026-07-23,TV002,78044637,en.wikipedia,en,Off_Campus,10555,2026-05-13,2026-05-13,batch,71,71
+20260724,2026-07-24,TV002,78044637,en.wikipedia,en,Off_Campus,10332,2026-05-13,2026-05-13,batch,72,72
+20260725,2026-07-25,TV002,78044637,en.wikipedia,en,Off_Campus,11101,2026-05-13,2026-05-13,batch,73,73
+20260726,2026-07-26,TV002,78044637,en.wikipedia,en,Off_Campus,12243,2026-05-13,2026-05-13,batch,74,74
+20260727,2026-07-27,TV002,78044637,en.wikipedia,en,Off_Campus,11083,2026-05-13,2026-05-13,batch,75,75
+20260728,2026-07-28,TV002,78044637,en.wikipedia,en,Off_Campus,10470,2026-05-13,2026-05-13,batch,76,76
+20260729,2026-07-29,TV002,78044637,en.wikipedia,en,Off_Campus,10356,2026-05-13,2026-05-13,batch,77,77
+20260730,2026-07-30,TV002,78044637,en.wikipedia,en,Off_Campus,10152,2026-05-13,2026-05-13,batch,78,78
+20260731,2026-07-31,TV002,78044637,en.wikipedia,en,Off_Campus,12480,2026-05-13,2026-05-13,batch,79,79
+20260801,2026-08-01,TV002,78044637,en.wikipedia,en,Off_Campus,10664,2026-05-13,2026-05-13,batch,80,80
+20260802,2026-08-02,TV002,78044637,en.wikipedia,en,Off_Campus,10980,2026-05-13,2026-05-13,batch,81,81
+20260803,2026-08-03,TV002,78044637,en.wikipedia,en,Off_Campus,10048,2026-05-13,2026-05-13,batch,82,82
+20260804,2026-08-04,TV002,78044637,en.wikipedia,en,Off_Campus,9482,2026-05-13,2026-05-13,batch,83,83
+20260805,2026-08-05,TV002,78044637,en.wikipedia,en,Off_Campus,9032,2026-05-13,2026-05-13,batch,84,84
+20260806,2026-08-06,TV002,78044637,en.wikipedia,en,Off_Campus,8939,2026-05-13,2026-05-13,batch,85,85
+20260807,2026-08-07,TV002,78044637,en.wikipedia,en,Off_Campus,9444,2026-05-13,2026-05-13,batch,86,86
+20260808,2026-08-08,TV002,78044637,en.wikipedia,en,Off_Campus,9573,2026-05-13,2026-05-13,batch,87,87
+20260809,2026-08-09,TV002,78044637,en.wikipedia,en,Off_Campus,11357,2026-05-13,2026-05-13,batch,88,88
+20260810,2026-08-10,TV002,78044637,en.wikipedia,en,Off_Campus,10498,2026-05-13,2026-05-13,batch,89,89
+20260811,2026-08-11,TV002,78044637,en.wikipedia,en,Off_Campus,10982,2026-05-13,2026-05-13,batch,90,90
+20260812,2026-08-12,TV002,78044637,en.wikipedia,en,Off_Campus,9532,2026-05-13,2026-05-13,batch,91,91
+20260813,2026-08-13,TV002,78044637,en.wikipedia,en,Off_Campus,9219,2026-05-13,2026-05-13,batch,92,92
+20260814,2026-08-14,TV002,78044637,en.wikipedia,en,Off_Campus,9653,2026-05-13,2026-05-13,batch,93,93
+20260815,2026-08-15,TV002,78044637,en.wikipedia,en,Off_Campus,9322,2026-05-13,2026-05-13,batch,94,94
+20260816,2026-08-16,TV002,78044637,en.wikipedia,en,Off_Campus,9824,2026-05-13,2026-05-13,batch,95,95
+20260817,2026-08-17,TV002,78044637,en.wikipedia,en,Off_Campus,9022,2026-05-13,2026-05-13,batch,96,96
+20260818,2026-08-18,TV002,78044637,en.wikipedia,en,Off_Campus,8172,2026-05-13,2026-05-13,batch,97,97
+20260819,2026-08-19,TV002,78044637,en.wikipedia,en,Off_Campus,8208,2026-05-13,2026-05-13,batch,98,98
+20260820,2026-08-20,TV002,78044637,en.wikipedia,en,Off_Campus,7977,2026-05-13,2026-05-13,batch,99,99
+20260821,2026-08-21,TV002,78044637,en.wikipedia,en,Off_Campus,8616,2026-05-13,2026-05-13,batch,100,100
+20260822,2026-08-22,TV002,78044637,en.wikipedia,en,Off_Campus,8224,2026-05-13,2026-05-13,batch,101,101
+20260823,2026-08-23,TV002,78044637,en.wikipedia,en,Off_Campus,8758,2026-05-13,2026-05-13,batch,102,102
+20260824,2026-08-24,TV002,78044637,en.wikipedia,en,Off_Campus,8396,2026-05-13,2026-05-13,batch,103,103
+20260825,2026-08-25,TV002,78044637,en.wikipedia,en,Off_Campus,8302,2026-05-13,2026-05-13,batch,104,104
+20260826,2026-08-26,TV002,78044637,en.wikipedia,en,Off_Campus,8161,2026-05-13,2026-05-13,batch,105,105
+20260827,2026-08-27,TV002,78044637,en.wikipedia,en,Off_Campus,7837,2026-05-13,2026-05-13,batch,106,106
+20260828,2026-08-28,TV002,78044637,en.wikipedia,en,Off_Campus,7942,2026-05-13,2026-05-13,batch,107,107
+20260829,2026-08-29,TV002,78044637,en.wikipedia,en,Off_Campus,8164,2026-05-13,2026-05-13,batch,108,108
+20260830,2026-08-30,TV002,78044637,en.wikipedia,en,Off_Campus,8492,2026-05-13,2026-05-13,batch,109,109
+20260831,2026-08-31,TV002,78044637,en.wikipedia,en,Off_Campus,7598,2026-05-13,2026-05-13,batch,110,110
+20260901,2026-09-01,TV002,78044637,en.wikipedia,en,Off_Campus,7541,2026-05-13,2026-05-13,batch,111,111

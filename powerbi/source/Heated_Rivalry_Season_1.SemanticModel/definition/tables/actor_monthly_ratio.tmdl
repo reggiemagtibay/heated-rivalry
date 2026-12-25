@@ -1,0 +1,49 @@
+/// Actor article views divided by series article views, by complete month of 2026.
+table actor_monthly_ratio
+	lineageTag: d8dc7eec-f92e-58b1-85e8-0934d8b3d468
+
+	measure 'Hudson Williams monthly ratio' = IF(CONTAINS(VALUES(entities[entity_id]), entities[entity_id], "ACT001"), SELECTEDVALUE(actor_monthly_ratio[WilliamsRatio]))
+		formatString: 0.00"×"
+		lineageTag: e2ed2f45-dfda-4e88-bfca-800218dd7c22
+
+	measure 'Connor Storrie monthly ratio' = IF(CONTAINS(VALUES(entities[entity_id]), entities[entity_id], "ACT002"), SELECTEDVALUE(actor_monthly_ratio[StorrieRatio]))
+		formatString: 0.00"×"
+		lineageTag: 10ad2105-3c0b-4c8d-9a17-ce5a776a2a0d
+
+	measure 'Equal article traffic' = IF(HASONEVALUE(actor_monthly_ratio[Month]), 1)
+		formatString: 0.00"×"
+		lineageTag: 96ec09a3-48dd-4608-8b78-81e4724f03af
+
+	column Month
+		dataType: string
+		lineageTag: bf81a310-a29b-4d20-9a81-2f56b6ef968e
+		summarizeBy: none
+		sourceColumn: [Month]
+		sortByColumn: MonthOrder
+
+	column MonthOrder
+		dataType: int64
+		lineageTag: c434b755-6e04-485a-bbdd-7c24801a9699
+		summarizeBy: none
+		sourceColumn: [MonthOrder]
+
+	column WilliamsRatio
+		dataType: double
+		lineageTag: 9fcdc748-3327-4c3f-bb9f-acfffb4c1386
+		summarizeBy: none
+		sourceColumn: [WilliamsRatio]
+
+	column StorrieRatio
+		dataType: double
+		lineageTag: 2430d0eb-3d08-4853-bf94-73bafae0e299
+		summarizeBy: none
+		sourceColumn: [StorrieRatio]
+
+	partition actor_monthly_ratio = calculated
+		mode: import
+		source =
+				ADDCOLUMNS(
+				    DATATABLE("Month", STRING, "MonthOrder", INTEGER, {{"Jan", 1}, {"Feb", 2}, {"Mar", 3}, {"Apr", 4}, {"May", 5}, {"Jun", 6}, {"Jul", 7}, {"Aug", 8}, {"Sep", 9}, {"Oct", 10}, {"Nov", 11}}),
+				    "WilliamsRatio", VAR FirstDay = DATE(2026, [MonthOrder], 1) RETURN CALCULATE(DIVIDE(SUM(actor_daily[actor_views]), SUM(actor_daily[series_views])), actor_daily[entity_id] = "ACT001", actor_daily[observation_date] >= FirstDay, actor_daily[observation_date] <= EOMONTH(FirstDay, 0)),
+				    "StorrieRatio", VAR FirstDay = DATE(2026, [MonthOrder], 1) RETURN CALCULATE(DIVIDE(SUM(actor_daily[actor_views]), SUM(actor_daily[series_views])), actor_daily[entity_id] = "ACT002", actor_daily[observation_date] >= FirstDay, actor_daily[observation_date] <= EOMONTH(FirstDay, 0))
+				)

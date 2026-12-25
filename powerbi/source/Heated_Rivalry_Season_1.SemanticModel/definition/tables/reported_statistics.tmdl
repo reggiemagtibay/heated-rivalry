@@ -1,0 +1,113 @@
+/// Individual figures published by other organizations and cited in the report.
+table reported_statistics
+	lineageTag: 69fbf0dc-16f9-51ae-8e69-c01ed5e73723
+
+	/// Identifier
+	column statistic_id
+		dataType: string
+		lineageTag: bd76e2fc-5738-5f3a-8be8-c48531008069
+		summarizeBy: none
+		sourceColumn: statistic_id
+
+	/// Market or topic
+	column domain
+		dataType: string
+		lineageTag: 0cf54dcf-5f4f-5f52-a8ef-52e639d1cbf3
+		summarizeBy: none
+		sourceColumn: domain
+
+	/// Identifier in entities
+	column entity_id
+		dataType: string
+		lineageTag: efd6b61b-d2e8-5ed5-9aab-78eb2996bec8
+		summarizeBy: none
+		sourceColumn: entity_id
+
+	/// What the figure describes
+	column subject
+		dataType: string
+		lineageTag: c57a09ff-ade3-5114-ada1-1f7dc1b60f7b
+		summarizeBy: none
+		sourceColumn: subject
+
+	/// What was measured
+	column metric
+		dataType: string
+		lineageTag: e2ed9939-b8d8-5411-ada3-cd086d4303c5
+		summarizeBy: none
+		sourceColumn: metric
+
+	/// Published value
+	column value
+		dataType: double
+		lineageTag: f0dbab1f-ad52-56d9-87e6-25179db470f6
+		summarizeBy: none
+		sourceColumn: value
+
+	/// Unit
+	column unit
+		dataType: string
+		lineageTag: 4bf774ee-ae81-567b-9de4-ee4f5bf3d728
+		summarizeBy: none
+		sourceColumn: unit
+
+	/// How exact the source says it is
+	column qualifier
+		dataType: string
+		lineageTag: c287cc1f-28d3-5006-9b51-edc56357bfb6
+		summarizeBy: none
+		sourceColumn: qualifier
+
+	/// Period covered
+	column reported_period
+		dataType: string
+		lineageTag: b602a866-e47d-59da-b7b6-0a6e742ab641
+		summarizeBy: none
+		sourceColumn: reported_period
+
+	/// Market or population covered
+	column coverage
+		dataType: string
+		lineageTag: 4074db16-9871-583e-923c-33df28f6b1c9
+		summarizeBy: none
+		sourceColumn: coverage
+
+	/// Organization that produced or reported the figure
+	column provider
+		dataType: string
+		lineageTag: aebc0d0f-9aef-5d38-a733-a88914b500f8
+		summarizeBy: none
+		sourceColumn: provider
+
+	/// Number in the report’s source list. Blank if the source is not in the report
+	column report_reference
+		dataType: int64
+		formatString: 0
+		lineageTag: b36ffa88-c814-5b03-ae79-6925b56c7f3f
+		summarizeBy: none
+		sourceColumn: report_reference
+
+	/// Address of the source
+	column source_url
+		dataType: string
+		lineageTag: f0a30f17-9a10-5051-918e-8e769b2cb047
+		summarizeBy: none
+		sourceColumn: source_url
+
+	/// What to keep in mind
+	column limitation
+		dataType: string
+		lineageTag: 64e6210b-12c4-5d89-b334-5cf39945eba6
+		summarizeBy: none
+		sourceColumn: limitation
+
+	partition reported_statistics = m
+		mode: import
+		source =
+				let
+				    Source = ReadTable("source\reported_statistics", "5Znfbts4Fsbv5ykIAwvsAqRkyX+zd0k6bafTJkWdttirgpJoixNJVEkqiueq77BXC+y+XJ9kP1K2HLtus50OMJtObuLIDMXz4+E53zk0lltprEzfyYxmquSyoqKy0q7dA9Mkv4jU0lJYLVN6w4tG0KaSlr5veCGXUmiqRa20Fdm7WmipMpqqG6H5StBaqxuZ9SPeabEUWlSpoEY1OhXvGl3QQpbSLUFVP7waRvSNFK2sVvTqzRB/PRUcE5NXEi/Wa6Iq8vTskrzgt3SwGUhKWTVWGEpqLUosR5BWiOsBHQ27H7odwGus51aWmLFY05d3R9PNrAF5ItRK8zpfk0pZkqpqKXUpMvq8wTT4T3IjObnKBbkQLfmH0tfkSpaYfExza2vz9zBs2zao1tY9DVJVhvEwnobDKIyGYdIYWQljQswoeZh745jujGN5oljJb1mt6qbgGhsQ5LYs6I+3PLXEiBtRsYyvSaKaKsP3wuyvMSCvRAojwUtWpGdNJgHAxt8AdgnLix5rPD7gWipQtDmv6OPdwO+f6OhbiKqiUP5RBzWefB7qW4wgfGmFxt9isxnfP97x/4z3tIs2ZFWohBewV7RCG4JgREQtjcoEjTbBgB77EjbXvFqTbRijg0fSpIUyeN1jkeiG433xlBIHJiAvfZDzlhjr1jSgT/ybA/LGz04ygU2SLqLdGUXfcl3hyzOtTEDcG1yUXNPZ3j4YkQYrdROe6jSXN8KEIltxHWbc8jAaj2bRcBbCjs3HeOqMiqKwTbLx+3gi8AoQMybnWuSqyNx+0AvPHDZqnrjTKW3uId3xSAd8Qk+bTProfIw4fatKURFuCCd+fqKW3iFLwU2jMfD1gvCsKSzh23lmQwrQKbIJ5XACS6+kLQQztUiROVICsw59gr44nM7QCykKIyo6muz7bPfY+6ysjFzl1nTOq0ULb4R9DAvcumtIF3zt35Y7y/2Cts7y8cO/4K+3LqPBiQFjSl82SSGNG0rPLi9/PuKCf62wg8XfkElk5SyonYMbUKfxdDo9GdHuEd351WOpjSVInNqdZvBzq6WgqFWzyuHM2HUSzwf0sgEna4j3EbwyWZNzqVNecXKm1PUCn+jhA3/QN6t2Lu7iBvIcXnAXWt0PaP33nl7dhrUzwtMbjodTnP3hcDpjS7dgtlkw82OYQfgxbCmKgo1Y1J14EJt9BbFXvLp2J7iLZ3deQRJhrMHU+Ii5LJ1SjbE7hMcJPkBc87u4KHzdj0aoVNeGDq6URSTrHvkJKFnjcBNnn/80oGwURP3p+s744CBcCx8UrLi17jyeHOLqIg2CiAuzdPDyi6iGwfxPgyoaHqLS0PQuGt8DKZ4E4++V0rlPf1ioT368M77Nkc8uq/UtWVilSx+6CSTOjSxcDoiir4honTF3TyxJId5QA82d7Nhi3am6wQX+sUzAdDT0ymJCrCLPeOXVRjTr1MbvmwlmX0s6Qi49OYE2ZQfKL9GCXxufXWUq9hgbYltFuimJqLJaYTooHq9CmhJC0ULYkJVWrc0d5njPXy+XS3LOy7oxm1i4uAsziifHWJ726vhge7YlIe3FXY84Hj08xGdi2RktyB1OKGfFjTRObhrhVfbW7MzxHdEXUPEpffF68dO5c+HBxw//Pi0KP82Vo27IAh8XXGYfP/wHciQ4Da6CJhjQAaKHgoYXCCAZdCyWVCJ0dGIS4rnCeaoy1Q7o1NcvdDvklwZBA6Ifpf/gkUg7R598/PDPeefrA/oaAhmsF04bwzsutVy5wgb7lCqdOVfYK2DOZFEkimtoq5MeseaZVLdBWprAqJRDOehyW8FMwigOo1loGWeWNcwwjoDgaHr5Zxi2BaFCZqwQPDMskasVtMfhLph1leYsacrasLWwDDQ6GzFHSF+5wqbzGAez326Hffy7Y9/UKygeG92D31Q2PflOZ++gRzGoR5M/DfbJb8d+jHofeFDuf5IbP6G8ORnbPPMde34f+lA5GaLaiqS8SH1wV5Xbh+lmHw4TpnF7ZzVPr2lvGcAMUTQnqMdqZXzhTOcHwn9wjprT+ooRMbxBbokn2wC+R/Rz9JBmt/RSHiTb555a6ZYapu4NLMF6Dxsdu0WzbpBfLOsnYTCARfFoGp/M5+NxSE8rAoVRIAZvEo9TThcqICek5S7TaOy2/YwLz+5Hd1pgY5h437iv4JPEdWTR03GyiHafd+R8AwmZ2FW9ntxOXfwfksNRXUKxEu5M7KSUgzK/H8obWa2LTR1OY6+7PqnAHxSLwU9VWjRZ1x5zbjKOKKzqNhs9JOVbJzzLggEIndCnKr0Wa0ovnj4n6OdfO1GDHL3AMp64luzV5pkXuq4DtuKloPH4i5FthtgVjw4iWy9e4zm+7gePtzHushKbFZCumqf9IkZRT9Dg2QrPPL2kUKtQmsMwlOGDa+RUOWKYn3Ej8F1Ac20xoEZYy/zfSfPrr77dhci2agTh1mKvXfEDF4qHvxVQfATQVkaOYP9J50IPiNECdpGE471o77qenvOuePwXFNQrNN8creheWoPjuFx/ED081YfAAT3iYT/uYlePBlzGd8TlH0oIBOJ7CSwwJ/qZ2zVuu6I17rZywDV0fqxHs2fvH2rkI7Vpv+KSDjd+y/WmG+fuAkjSrFG4OFcYfTuIkyD+MojJQwAxpo856lS45un5lROXC+H7T2QE6YcILlcoFd31iqvlnRHEifGY5lDs+0XRrmJdiNruNQKm5GeXdxY1h9Y3TYnb0S5YJFBEuDNBgtKutw2Jil3xq8629xVAij64u2Z4hpchazzjqUrIc9VI4zMZhIPQlpOLrgrHnZCho9Fe0cq7IZUfUWGAR206S9lowraWspViN1LzgvnbKZY3GU4ta5HPJKQza3H+DZNeOirtZDSkp3R5j6MZ766kss1qexHJ0xRJ0rWx4BCnLV5kjl9GnGN9uJGCC6ZaoI3TjSUttgbSk3f/uYvWL3ALNRoiDMOTNun++Ax+Wf1XuCM24LO7KpPVUnVIeOh+h7PpNJpM4k9SPQ4I6wQ94/A+/wrWLYu57MCiKX5XwONTvPNW1/qG6/KSh/SH/wI="),
+				    Typed = Table.TransformColumnTypes(Source, {{"statistic_id", type text}, {"domain", type text}, {"entity_id", type text}, {"subject", type text}, {"metric", type text}, {"value", type number}, {"unit", type text}, {"qualifier", type text}, {"reported_period", type text}, {"coverage", type text}, {"provider", type text}, {"report_reference", Int64.Type}, {"source_url", type text}, {"limitation", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

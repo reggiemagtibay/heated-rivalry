@@ -1,0 +1,82 @@
+/// Views of the featured song’s article around episode four.
+table song_windows
+	lineageTag: 74eaabb0-ea4e-5f2d-b294-32d1aefb2a23
+
+	measure 'Song Window Views' = IF(COUNTROWS('song_windows') = 1 && SELECTEDVALUE('song_windows'[observed_days]) = 4, SELECTEDVALUE('song_windows'[views]))
+		formatString: #,0
+		lineageTag: bfcc39b8-8110-4848-a776-dd58f1db4b76
+
+	measure 'Song Window Multiple' =
+			VAR EventViews = CALCULATE([Song Window Views], 'song_windows'[window_role] = "event")
+			VAR ComparisonViews = CALCULATE([Song Window Views], 'song_windows'[window_role] = "comparison")
+			RETURN DIVIDE(EventViews, ComparisonViews)
+		formatString: 0.00"x"
+		lineageTag: 0dbcd628-75ab-4c53-9520-00ce6beffba8
+
+	/// comparison or event
+	column window_role
+		dataType: string
+		lineageTag: 70e430de-5d7d-55ec-9a13-2ec27c190bb1
+		summarizeBy: none
+		sourceColumn: window_role
+
+	/// First day
+	column start_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: e668f5f4-6d0c-5585-a26c-b88955bd5257
+		summarizeBy: none
+		sourceColumn: start_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Last day
+	column end_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 6e81da75-9a78-5843-a380-4fb525479424
+		summarizeBy: none
+		sourceColumn: end_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Days with data
+	column observed_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 0300f81a-ead7-512d-ac64-cb9a75ce3ec3
+		summarizeBy: none
+		sourceColumn: observed_days
+
+	/// Total
+	column views
+		dataType: int64
+		formatString: #,0
+		lineageTag: 5f15001c-4749-51fe-a1e1-07a5d5e142a4
+		summarizeBy: none
+		sourceColumn: views
+
+	/// Event total divided by comparison total
+	column event_to_comparison_multiplier
+		dataType: double
+		lineageTag: c88e9701-c891-58f7-93c4-5492dc890709
+		summarizeBy: none
+		sourceColumn: event_to_comparison_multiplier
+
+	column window_label
+		dataType: string
+		lineageTag: 0a5c09e5-ea92-5547-8fd1-a19f7b1e314d
+		summarizeBy: none
+		sourceColumn: window_label
+
+	partition song_windows = m
+		mode: import
+		source =
+				let
+				    Source = ReadTable("analytical\song_windows", "RcxBDsMgDATAO29xKmNCmt8gWnxAIjgCCsrvm7ZSc5v1rjxiDjJckcRQmy/NBd8YOIcf5FG5dP6ko0KPPCpw59xcE/eUbfclVslue6UW9xS5qOsKhGQnTRPaiyvMYBAJ1PfPv9B00Z4bvS53A8uNCE/amQxabdQb"),
+				    Typed = Table.TransformColumnTypes(Source, {{"window_role", type text}, {"start_date", type date}, {"end_date", type date}, {"observed_days", Int64.Type}, {"views", Int64.Type}, {"event_to_comparison_multiplier", type number}}, "en-US"),
+				    Labels = Table.AddColumn(Typed, "window_label", each if [window_role] = "comparison" then "Dec 5–8" else "Dec 12–15", type text)
+				in
+				    Labels
+
+	annotation PBI_ResultType = Table

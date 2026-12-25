@@ -1,0 +1,67 @@
+/// Each series’ 28-day totals after its premiere, with its own first 28 days set to 100.
+table peer_trajectory
+	lineageTag: 2dbd328d-2527-5026-833f-67cc96a01c93
+
+	measure 'Heated Rivalry trajectory' = IF(CONTAINS(VALUES(entities[entity_id]), entities[entity_id], "TV001"), SELECTEDVALUE(peer_trajectory[TV001Index]))
+		formatString: 0.0
+		lineageTag: 5216dd13-da5d-465a-91a8-b19897b19aba
+
+	measure 'Fellow Travelers trajectory' = IF(CONTAINS(VALUES(entities[entity_id]), entities[entity_id], "TV003"), SELECTEDVALUE(peer_trajectory[TV003Index]))
+		formatString: 0.0
+		lineageTag: 9a0243fe-a2de-4327-aac0-70eeeecf4bd9
+
+	measure 'Off Campus trajectory' = IF(CONTAINS(VALUES(entities[entity_id]), entities[entity_id], "TV002"), SELECTEDVALUE(peer_trajectory[TV002Index]))
+		formatString: 0.0
+		lineageTag: 4a976dd8-c56e-4a79-b917-7adcfec62cee
+
+	measure 'Heartstopper trajectory' = IF(CONTAINS(VALUES(entities[entity_id]), entities[entity_id], "TV004"), SELECTEDVALUE(peer_trajectory[TV004Index]))
+		formatString: 0.0
+		lineageTag: 84d93092-20b5-4822-9c37-954103d99ba5
+
+	column Period
+		dataType: string
+		lineageTag: a215918c-051a-44d5-8317-bcf791de8c4b
+		summarizeBy: none
+		sourceColumn: [Period]
+		sortByColumn: PeriodOrder
+
+	column PeriodOrder
+		dataType: int64
+		lineageTag: 9278cfcc-ca13-46d4-975a-7b8e2aa800c7
+		summarizeBy: none
+		sourceColumn: [PeriodOrder]
+
+	column TV001Index
+		dataType: double
+		lineageTag: 83c12e8e-5984-403d-8ae0-52a5ade73d86
+		summarizeBy: none
+		sourceColumn: [TV001Index]
+
+	column TV003Index
+		dataType: double
+		lineageTag: 16492a23-df81-4aca-8daf-8c461db5162c
+		summarizeBy: none
+		sourceColumn: [TV003Index]
+
+	column TV002Index
+		dataType: double
+		lineageTag: 650144d5-cb92-4f7a-9402-b20aa22e6b24
+		summarizeBy: none
+		sourceColumn: [TV002Index]
+
+	column TV004Index
+		dataType: double
+		lineageTag: 9a9e8eeb-8796-4849-b09c-78cec1695d63
+		summarizeBy: none
+		sourceColumn: [TV004Index]
+
+	partition peer_trajectory = calculated
+		mode: import
+		source =
+				ADDCOLUMNS(
+				    DATATABLE("Period", STRING, "PeriodOrder", INTEGER, {{"Days 1–28", 1}, {"Days 29–56", 2}, {"Days 57–84", 3}, {"Days 85–112", 4}}),
+				    "TV001Index", VAR Position = [PeriodOrder] - 1 RETURN CALCULATE(MAX(peer_windows[index_vs_first_block]), peer_windows[entity_id] = "TV001", peer_windows[alignment] = "premiere", peer_windows[block] = Position),
+				    "TV003Index", VAR Position = [PeriodOrder] - 1 RETURN CALCULATE(MAX(peer_windows[index_vs_first_block]), peer_windows[entity_id] = "TV003", peer_windows[alignment] = "premiere", peer_windows[block] = Position),
+				    "TV002Index", VAR Position = [PeriodOrder] - 1 RETURN CALCULATE(MAX(peer_windows[index_vs_first_block]), peer_windows[entity_id] = "TV002", peer_windows[alignment] = "premiere", peer_windows[block] = Position),
+				    "TV004Index", VAR Position = [PeriodOrder] - 1 RETURN CALCULATE(MAX(peer_windows[index_vs_first_block]), peer_windows[entity_id] = "TV004", peer_windows[alignment] = "premiere", peer_windows[block] = Position)
+				)

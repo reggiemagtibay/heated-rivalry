@@ -1,0 +1,400 @@
+{
+  "attention": {
+    "weekly_article_views": {
+      "premiere": 617935,
+      "finale": 792421,
+      "following": 608996
+    },
+    "premiere_to_finale_week_change_pct": 28.236950488319977,
+    "first_84_days": 6524373,
+    "day_85_to_december_15_2026": 2423091,
+    "article_peak": {
+      "date": "2026-01-12",
+      "views": 167226
+    },
+    "search_peak": {
+      "date": "2025-12-26",
+      "score": 100
+    },
+    "search_score_on_article_peak": 49,
+    "days_between_peaks": 17
+  },
+  "staying_power": {
+    "series": [
+      {
+        "series": "Heated Rivalry",
+        "release": "two episodes, then weekly",
+        "views_by_28_day_block": [
+          2353004,
+          2884357,
+          1287012,
+          756166
+        ],
+        "index_by_28_day_block": [
+          100.0,
+          122.58189956328167,
+          54.69654960212562,
+          32.136196963541074
+        ],
+        "after_finale_weeks_5_to_8_as_pct_of_1_to_4": 44.2572217878625
+      },
+      {
+        "series": "Off Campus",
+        "release": "batch",
+        "views_by_28_day_block": [
+          2483733,
+          965211,
+          357774,
+          248785
+        ],
+        "index_by_28_day_block": [
+          100.0,
+          38.86130272456822,
+          14.404688426654555,
+          10.01657585577838
+        ],
+        "after_finale_weeks_5_to_8_as_pct_of_1_to_4": 37.489082898543195
+      },
+      {
+        "series": "Fellow Travelers",
+        "release": "weekly",
+        "views_by_28_day_block": [
+          419741,
+          416455,
+          291765,
+          129587
+        ],
+        "index_by_28_day_block": [
+          100.0,
+          99.2171362816594,
+          69.51072208814483,
+          30.873086022094576
+        ],
+        "after_finale_weeks_5_to_8_as_pct_of_1_to_4": 50.125728520398575
+      },
+      {
+        "series": "Heartstopper",
+        "release": "batch",
+        "views_by_28_day_block": [
+          1050467,
+          288842,
+          140572,
+          87501
+        ],
+        "index_by_28_day_block": [
+          100.0,
+          27.49653249459526,
+          13.381857783252592,
+          8.32972382759287
+        ],
+        "after_finale_weeks_5_to_8_as_pct_of_1_to_4": 26.453899469296097
+      }
+    ],
+    "heated_rivalry_block_4_without_march_1": {
+      "days": 27,
+      "views": 663417,
+      "pct_of_first_block": 28.194469707658804
+    }
+  },
+  "two_leads": {
+    "days_compared": 373,
+    "summary": {
+      "Hudson Williams": {
+        "total_views": 5563667,
+        "median_day": 5881.0,
+        "days_ahead_of_other_lead": 213,
+        "days_ahead_of_series": 67,
+        "busiest_day": "2026-01-12",
+        "busiest_day_views": 166776
+      },
+      "Connor Storrie": {
+        "total_views": 5673481,
+        "median_day": 5611.0,
+        "days_ahead_of_other_lead": 160,
+        "days_ahead_of_series": 43,
+        "busiest_day": "2026-03-01",
+        "busiest_day_views": 258578
+      }
+    },
+    "total_views_by_dates_removed": {
+      "None": {
+        "Hudson Williams": 5563667,
+        "Connor Storrie": 5673481
+      },
+      "January 7–13": {
+        "Hudson Williams": 4864646,
+        "Connor Storrie": 5118081
+      },
+      "February 27–March 2": {
+        "Hudson Williams": 5399504,
+        "Connor Storrie": 5226196
+      },
+      "May 3–9": {
+        "Hudson Williams": 5443092,
+        "Connor Storrie": 5461863
+      },
+      "All three": {
+        "Hudson Williams": 4579908,
+        "Connor Storrie": 4459178
+      }
+    },
+    "monthly_actor_to_series_ratio": {
+      "2026-01": {
+        "Hudson Williams": 0.7256553108544497,
+        "Connor Storrie": 0.6335972274750531
+      },
+      "2026-02": {
+        "Hudson Williams": 0.6576019626256848,
+        "Connor Storrie": 0.7338178718440503
+      },
+      "2026-03": {
+        "Hudson Williams": 0.8475761937147105,
+        "Connor Storrie": 1.3824030872886583
+      },
+      "2026-04": {
+        "Hudson Williams": 1.0127929313759367,
+        "Connor Storrie": 0.8188479302055117
+      },
+      "2026-05": {
+        "Hudson Williams": 1.0991211692373557,
+        "Connor Storrie": 1.4498130948558472
+      },
+      "2026-06": {
+        "Hudson Williams": 0.9207257248947186,
+        "Connor Storrie": 0.8965852087767229
+      },
+      "2026-07": {
+        "Hudson Williams": 1.0111849472604255,
+        "Connor Storrie": 0.863359909876684
+      },
+      "2026-08": {
+        "Hudson Williams": 0.6452309776262319,
+        "Connor Storrie": 0.7804544817600074
+      },
+      "2026-09": {
+        "Hudson Williams": 0.7991817227271082,
+        "Connor Storrie": 0.7560592345848872
+      },
+      "2026-10": {
+        "Hudson Williams": 0.9425161818795073,
+        "Connor Storrie": 0.7873709063458666
+      },
+      "2026-11": {
+        "Hudson Williams": 0.9329050108410817,
+        "Connor Storrie": 0.6816180480732139
+      }
+    },
+    "january_7_to_13_change_in_daily_average_pct": {
+      "Hudson Williams": 118.88713794876975,
+      "Connor Storrie": 74.61400370355233,
+      "Heated Rivalry": 42.83557482683029
+    }
+  },
+  "publicity": [
+    {
+      "event_id": "P01",
+      "date": "2025-12-09",
+      "event": "Trailer shown during an NHL broadcast",
+      "change_pct": {
+        "Hudson Williams": -3.381572381254816,
+        "Connor Storrie": -24.86710758104892,
+        "Heated Rivalry": -29.535575716911232
+      }
+    },
+    {
+      "event_id": "P02",
+      "date": "2025-12-12",
+      "event": "Second season announced",
+      "change_pct": {
+        "Hudson Williams": 4.1345624090322275,
+        "Connor Storrie": 6.9475880605460505,
+        "Heated Rivalry": 15.755432254994206
+      }
+    },
+    {
+      "event_id": "P03",
+      "date": "2026-01-07",
+      "event": "The Tonight Show",
+      "change_pct": {
+        "Hudson Williams": 62.20997917588995,
+        "Connor Storrie": 19.425583266291223,
+        "Heated Rivalry": 8.682756426871507
+      }
+    },
+    {
+      "event_id": "P04",
+      "date": "2026-01-11",
+      "event": "Golden Globes presentation",
+      "change_pct": {
+        "Hudson Williams": 51.24317257506377,
+        "Connor Storrie": 69.13310788659399,
+        "Heated Rivalry": 46.30194232379652
+      }
+    },
+    {
+      "event_id": "P05",
+      "date": "2026-01-12",
+      "event": "Late Night",
+      "change_pct": {
+        "Hudson Williams": 40.906427510997915,
+        "Connor Storrie": 67.8539611578146,
+        "Heated Rivalry": 35.464891497229175
+      }
+    },
+    {
+      "event_id": "P06",
+      "date": "2026-01-16",
+      "event": "Dsquared2 runway",
+      "change_pct": {
+        "Hudson Williams": -37.69528935466981,
+        "Connor Storrie": -37.13499247307678,
+        "Heated Rivalry": -24.98893137452204
+      }
+    },
+    {
+      "event_id": "P07",
+      "date": "2026-01-25",
+      "event": "Olympic torch relay",
+      "change_pct": {
+        "Hudson Williams": -11.973815324614645,
+        "Connor Storrie": -0.7289123949010046,
+        "Heated Rivalry": -1.9814934336064627
+      }
+    },
+    {
+      "event_id": "P08",
+      "date": "2026-02-28",
+      "event": "Saturday Night Live, hosted by Storrie",
+      "change_pct": {
+        "Hudson Williams": 158.89542493967733,
+        "Connor Storrie": 366.83122332042626,
+        "Heated Rivalry": 77.1626236665141
+      }
+    },
+    {
+      "event_id": "P09",
+      "date": "2026-05-02",
+      "event": "Saturday Night Live cameo",
+      "change_pct": {
+        "Hudson Williams": 12.51202367739548,
+        "Connor Storrie": 101.43476376246205,
+        "Heated Rivalry": 5.757725065108743
+      }
+    },
+    {
+      "event_id": "P10",
+      "date": "2026-05-04",
+      "event": "Met Gala",
+      "change_pct": {
+        "Hudson Williams": 253.8963705041879,
+        "Connor Storrie": 662.2132870328063,
+        "Heated Rivalry": 72.69651223321188
+      }
+    },
+    {
+      "event_id": "P11",
+      "date": "2026-05-31",
+      "event": "Canadian Screen Awards, main ceremony",
+      "change_pct": {
+        "Hudson Williams": 87.34571801676564,
+        "Connor Storrie": 49.68576540208267,
+        "Heated Rivalry": 51.80395301007425
+      }
+    },
+    {
+      "event_id": "P12",
+      "date": "2026-07-08",
+      "event": "Emmy nomination",
+      "change_pct": {
+        "Hudson Williams": 16.37524285317791,
+        "Connor Storrie": 72.48532823802374,
+        "Heated Rivalry": 8.004616030214006
+      }
+    },
+    {
+      "event_id": "P13",
+      "date": "2026-07-13",
+      "event": "News coverage from Paris",
+      "change_pct": {
+        "Hudson Williams": 109.16316820598935,
+        "Connor Storrie": -36.98895851984483,
+        "Heated Rivalry": 4.313539192399052
+      }
+    },
+    {
+      "event_id": "P14",
+      "date": "2026-09-06",
+      "event": "Creative Arts Emmys",
+      "change_pct": {
+        "Hudson Williams": 18.529889832039004,
+        "Connor Storrie": 63.955500618046976,
+        "Heated Rivalry": -6.965918536990856
+      }
+    },
+    {
+      "event_id": "P15",
+      "date": "2026-09-30",
+      "event": "Kate Spade summit",
+      "change_pct": {
+        "Hudson Williams": 64.30396873120866,
+        "Connor Storrie": -2.5775486623411226,
+        "Heated Rivalry": -7.050104516374233
+      }
+    },
+    {
+      "event_id": "P16",
+      "date": "2026-10-07",
+      "event": "Bvlgari announcement",
+      "change_pct": {
+        "Hudson Williams": -22.502463054187196,
+        "Connor Storrie": -19.354838709677423,
+        "Heated Rivalry": -3.3328742597438343
+      }
+    }
+  ],
+  "international": {
+    "places": 250,
+    "places_scored": 66,
+    "highest_scores": {
+      "Georgia": 100,
+      "Canada": 85,
+      "Hungary": 73,
+      "Australia": 64,
+      "Czechia": 63,
+      "Ireland": 58,
+      "United States": 57,
+      "Latvia": 56,
+      "Kazakhstan": 53,
+      "Denmark": 51,
+      "Finland": 51,
+      "Russia": 51,
+      "Sweden": 51
+    },
+    "european_release": {
+      "de": {
+        "feb_1_to_4": 12145,
+        "feb_5_to_8": 27779,
+        "change_pct": 128.72787155207902,
+        "change_same_weekdays_pct": 107.46079163554892
+      },
+      "fr": {
+        "feb_1_to_4": 10021,
+        "feb_5_to_8": 19200,
+        "change_pct": 91.59764494561422,
+        "change_same_weekdays_pct": 68.48016848016849
+      },
+      "en": {
+        "feb_1_to_4": 186029,
+        "feb_5_to_8": 170884,
+        "change_pct": -8.141203790806806,
+        "change_same_weekdays_pct": -26.26205527627349
+      }
+    }
+  },
+  "featured_song": {
+    "december_5_to_8": 3002,
+    "december_12_to_15": 18673,
+    "typical_day_before_premiere": 618.0,
+    "typical_day_january_to_june": 939.0
+  }
+}

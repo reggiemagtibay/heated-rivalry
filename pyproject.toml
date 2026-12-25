@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heated-rivalry"
+version = "1.0.0"
+description = "Data workflow for Heated Rivalry: The Economics of Obsession"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Reginald Magtibay" }]
+dependencies = ["duckdb==2.0.1", "pandas>=2.2", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

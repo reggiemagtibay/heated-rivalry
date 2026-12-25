@@ -1,0 +1,49 @@
+event_id,event_date,event,event_type,entity_id,baseline_views,event_views,percent_change
+P01,2025-12-09,Trailer shown during an NHL broadcast,series promotion,ACT001,110215,106488,-3.381572381254816
+P01,2025-12-09,Trailer shown during an NHL broadcast,series promotion,ACT002,129428,97243,-24.86710758104892
+P01,2025-12-09,Trailer shown during an NHL broadcast,series promotion,TV001,342790,241545,-29.535575716911232
+P02,2025-12-12,Second season announced,series promotion,ACT001,121609,126637,4.1345624090322275
+P02,2025-12-12,Second season announced,series promotion,ACT002,113104,120962,6.9475880605460505
+P02,2025-12-12,Second season announced,series promotion,TV001,277371,321072,15.755432254994206
+P03,2026-01-07,The Tonight Show,individual appearance,ACT001,182961,296781,62.20997917588995
+P03,2026-01-07,The Tonight Show,individual appearance,ACT002,186450,222669,19.425583266291223
+P03,2026-01-07,The Tonight Show,individual appearance,TV001,339512,368991,8.682756426871507
+P04,2026-01-11,Golden Globes presentation,joint appearance,ACT001,296781,448861,51.24317257506377
+P04,2026-01-11,Golden Globes presentation,joint appearance,ACT002,222669,376607,69.13310788659399
+P04,2026-01-11,Golden Globes presentation,joint appearance,TV001,368991,539841,46.30194232379652
+P05,2026-01-12,Late Night,individual appearance,ACT001,329381,464119,40.906427510997915
+P05,2026-01-12,Late Night,individual appearance,ACT002,246948,414512,67.8539611578146
+P05,2026-01-12,Late Night,individual appearance,TV001,403492,546590,35.464891497229175
+P06,2026-01-16,Dsquared2 runway,individual appearance,ACT001,464119,289168,-37.69528935466981
+P06,2026-01-16,Dsquared2 runway,individual appearance,ACT002,414512,260583,-37.13499247307678
+P06,2026-01-16,Dsquared2 runway,individual appearance,TV001,546590,410003,-24.98893137452204
+P07,2026-01-25,Olympic torch relay,joint appearance,ACT001,209741,184627,-11.973815324614645
+P07,2026-01-25,Olympic torch relay,joint appearance,ACT002,176976,175686,-0.7289123949010046
+P07,2026-01-25,Olympic torch relay,joint appearance,TV001,285088,279439,-1.9814934336064627
+P08,2026-02-28,"Saturday Night Live, hosted by Storrie",joint appearance,ACT001,63409,164163,158.89542493967733
+P08,2026-02-28,"Saturday Night Live, hosted by Storrie",joint appearance,ACT002,95813,447285,366.83122332042626
+P08,2026-02-28,"Saturday Night Live, hosted by Storrie",joint appearance,TV001,113612,201278,77.1626236665141
+P09,2026-05-02,Saturday Night Live cameo,individual appearance,ACT001,27030,30412,12.51202367739548
+P09,2026-05-02,Saturday Night Live cameo,individual appearance,ACT002,23070,46471,101.43476376246205
+P09,2026-05-02,Saturday Night Live cameo,individual appearance,TV001,28414,30050,5.757725065108743
+P10,2026-05-04,Met Gala,joint appearance,ACT001,24356,86195,253.8963705041879
+P10,2026-05-04,Met Gala,joint appearance,ACT002,21886,166818,662.2132870328063
+P10,2026-05-04,Met Gala,joint appearance,TV001,26894,46445,72.69651223321188
+P11,2026-05-31,"Canadian Screen Awards, main ceremony",series recognition,ACT001,23739,44474,87.34571801676564
+P11,2026-05-31,"Canadian Screen Awards, main ceremony",series recognition,ACT002,21799,32630,49.68576540208267
+P11,2026-05-31,"Canadian Screen Awards, main ceremony",series recognition,TV001,28687,43548,51.80395301007425
+P12,2026-07-08,Emmy nomination,individual recognition,ACT001,14412,16772,16.37524285317791
+P12,2026-07-08,Emmy nomination,individual recognition,ACT002,14654,25276,72.48532823802374
+P12,2026-07-08,Emmy nomination,individual recognition,TV001,19064,20590,8.004616030214006
+P13,2026-07-13,News coverage from Paris,news coverage,ACT001,17865,37367,109.16316820598935
+P13,2026-07-13,News coverage from Paris,news coverage,ACT002,26808,16892,-36.98895851984483
+P13,2026-07-13,News coverage from Paris,news coverage,TV001,21050,21958,4.313539192399052
+P14,2026-09-06,Creative Arts Emmys,individual recognition,ACT001,11074,13126,18.529889832039004
+P14,2026-09-06,Creative Arts Emmys,individual recognition,ACT002,12135,19896,63.955500618046976
+P14,2026-09-06,Creative Arts Emmys,individual recognition,TV001,24060,22384,-6.965918536990856
+P15,2026-09-30,Kate Spade summit,joint appearance,ACT001,13304,21859,64.30396873120866
+P15,2026-09-30,Kate Spade summit,joint appearance,ACT002,11251,10961,-2.5775486623411226
+P15,2026-09-30,Kate Spade summit,joint appearance,TV001,15787,14674,-7.050104516374233
+P16,2026-10-07,Bvlgari announcement,individual promotion,ACT001,15225,11799,-22.502463054187196
+P16,2026-10-07,Bvlgari announcement,individual promotion,ACT002,11718,9450,-19.354838709677423
+P16,2026-10-07,Bvlgari announcement,individual promotion,TV001,14522,14038,-3.3328742597438343

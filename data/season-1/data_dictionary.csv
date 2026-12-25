@@ -1,0 +1,157 @@
+layer,table,table_description,column,type,description
+source,entities,"People, series and works in the study.",entity_id,text,Identifier used across all tables
+source,entities,"People, series and works in the study.",entity_name,text,Name
+source,entities,"People, series and works in the study.",entity_type,text,"actor, author, novel, series or song"
+source,articles,Wikipedia articles and the dates for which each title is valid.,article_id,integer,"Wikipedia page ID, unique within a language edition"
+source,articles,Wikipedia articles and the dates for which each title is valid.,entity_id,text,Identifier in entities
+source,articles,Wikipedia articles and the dates for which each title is valid.,wiki_project,text,"Wikipedia edition, for example en.wikipedia"
+source,articles,Wikipedia articles and the dates for which each title is valid.,article_title,text,Exact article title used in the request
+source,articles,Wikipedia articles and the dates for which each title is valid.,valid_from,date,First day used
+source,articles,Wikipedia articles and the dates for which each title is valid.,valid_to,date,Last day used. Blank if open-ended
+source,release_dates,Premiere and finale dates for the four series.,entity_id,text,Identifier in entities
+source,release_dates,Premiere and finale dates for the four series.,series,text,Series title
+source,release_dates,Premiere and finale dates for the four series.,article_id,integer,"Wikipedia page ID, unique within a language edition"
+source,release_dates,Premiere and finale dates for the four series.,premiere,date,First release date
+source,release_dates,Premiere and finale dates for the four series.,finale,date,Last release date of the season
+source,release_dates,Premiere and finale dates for the four series.,release_cadence,text,How episodes were released. “batch” means all at once
+source,episodes,"Heated Rivalry season one episodes, from TVmaze.",entity_id,text,Identifier in entities
+source,episodes,"Heated Rivalry season one episodes, from TVmaze.",episode_id,integer,TVmaze episode ID
+source,episodes,"Heated Rivalry season one episodes, from TVmaze.",episode_number,integer,Number within the season
+source,episodes,"Heated Rivalry season one episodes, from TVmaze.",air_date,date,First release date
+source,episodes,"Heated Rivalry season one episodes, from TVmaze.",source_url,text,Address of the source
+source,wikipedia_pageviews_daily,"Daily views of nine articles. All access types, identified automated traffic excluded.",observation_date,date,Day in Coordinated Universal Time (UTC)
+source,wikipedia_pageviews_daily,"Daily views of nine articles. All access types, identified automated traffic excluded.",entity_id,text,Identifier in entities
+source,wikipedia_pageviews_daily,"Daily views of nine articles. All access types, identified automated traffic excluded.",article_id,integer,"Wikipedia page ID, unique within a language edition"
+source,wikipedia_pageviews_daily,"Daily views of nine articles. All access types, identified automated traffic excluded.",wiki_project,text,"Wikipedia edition, for example en.wikipedia"
+source,wikipedia_pageviews_daily,"Daily views of nine articles. All access types, identified automated traffic excluded.",article_title,text,Exact article title used in the request
+source,wikipedia_pageviews_daily,"Daily views of nine articles. All access types, identified automated traffic excluded.",pageviews,integer,Requests to open the article. Not people
+source,wikipedia_pageviews_monthly,"Monthly views of the author and novel articles, January to August 2026.",month_start,date,First day of the month
+source,wikipedia_pageviews_monthly,"Monthly views of the author and novel articles, January to August 2026.",entity_id,text,Identifier in entities
+source,wikipedia_pageviews_monthly,"Monthly views of the author and novel articles, January to August 2026.",article_id,integer,"Wikipedia page ID, unique within a language edition"
+source,wikipedia_pageviews_monthly,"Monthly views of the author and novel articles, January to August 2026.",pageviews,integer,Requests to open the article. Not people
+source,google_trends_daily,"Daily worldwide search interest, Web Search, Arts & Entertainment category.",query_group,text,Google Trends query. Scores can be compared only inside one group
+source,google_trends_daily,"Daily worldwide search interest, Web Search, Arts & Entertainment category.",entity_id,text,Identifier in entities
+source,google_trends_daily,"Daily worldwide search interest, Web Search, Arts & Entertainment category.",topic_label,text,Google Trends topic
+source,google_trends_daily,"Daily worldwide search interest, Web Search, Arts & Entertainment category.",topic_id,text,Google topic identifier
+source,google_trends_daily,"Daily worldwide search interest, Web Search, Arts & Entertainment category.",observation_date,date,Day reported by Google
+source,google_trends_daily,"Daily worldwide search interest, Web Search, Arts & Entertainment category.",reported_value_raw,text,Value exactly as exported
+source,google_trends_daily,"Daily worldwide search interest, Web Search, Arts & Entertainment category.",interest_index,integer,Relative interest from 0 to 100. Blank if Google suppressed it
+source,google_trends_daily,"Daily worldwide search interest, Web Search, Arts & Entertainment category.",value_status,text,"Positive, reported zero or suppressed"
+source,google_trends_regions,"Search interest by place, October 1, 2025 to March 31, 2026.",query_group,text,Google Trends query. Scores can be compared only inside one group
+source,google_trends_regions,"Search interest by place, October 1, 2025 to March 31, 2026.",entity_id,text,Identifier in entities
+source,google_trends_regions,"Search interest by place, October 1, 2025 to March 31, 2026.",topic_label,text,Google Trends topic
+source,google_trends_regions,"Search interest by place, October 1, 2025 to March 31, 2026.",topic_id,text,Google topic identifier
+source,google_trends_regions,"Search interest by place, October 1, 2025 to March 31, 2026.",region_label,text,Place name used by Google. Georgia is the country
+source,google_trends_regions,"Search interest by place, October 1, 2025 to March 31, 2026.",interest_index,integer,"Share of local searches, scaled to 100. Blank means no score, not zero"
+source,google_trends_regions,"Search interest by place, October 1, 2025 to March 31, 2026.",value_status,text,scored or no_score
+source,reported_statistics,Individual figures published by other organizations and cited in the report.,statistic_id,text,Identifier
+source,reported_statistics,Individual figures published by other organizations and cited in the report.,domain,text,Market or topic
+source,reported_statistics,Individual figures published by other organizations and cited in the report.,entity_id,text,Identifier in entities
+source,reported_statistics,Individual figures published by other organizations and cited in the report.,subject,text,What the figure describes
+source,reported_statistics,Individual figures published by other organizations and cited in the report.,metric,text,What was measured
+source,reported_statistics,Individual figures published by other organizations and cited in the report.,value,decimal,Published value
+source,reported_statistics,Individual figures published by other organizations and cited in the report.,unit,text,Unit
+source,reported_statistics,Individual figures published by other organizations and cited in the report.,qualifier,text,How exact the source says it is
+source,reported_statistics,Individual figures published by other organizations and cited in the report.,reported_period,text,Period covered
+source,reported_statistics,Individual figures published by other organizations and cited in the report.,coverage,text,Market or population covered
+source,reported_statistics,Individual figures published by other organizations and cited in the report.,provider,text,Organization that produced or reported the figure
+source,reported_statistics,Individual figures published by other organizations and cited in the report.,report_reference,integer,Number in the report’s source list. Blank if the source is not in the report
+source,reported_statistics,Individual figures published by other organizations and cited in the report.,source_url,text,Address of the source
+source,reported_statistics,Individual figures published by other organizations and cited in the report.,limitation,text,What to keep in mind
+source,publicity_events,"Dated appearances, announcements and news. Chosen in hindsight.",event_id,text,Identifier
+source,publicity_events,"Dated appearances, announcements and news. Chosen in hindsight.",event_date,date,Local date of the event
+source,publicity_events,"Dated appearances, announcements and news. Chosen in hindsight.",subject,text,Who or what it concerned
+source,publicity_events,"Dated appearances, announcements and news. Chosen in hindsight.",event,text,Short description
+source,publicity_events,"Dated appearances, announcements and news. Chosen in hindsight.",event_type,text,Classification used in the analysis
+source,publicity_events,"Dated appearances, announcements and news. Chosen in hindsight.",report_reference,integer,Number in the report’s source list. Blank if the source is not in the report
+source,publicity_events,"Dated appearances, announcements and news. Chosen in hindsight.",source_url,text,Address of the source
+analytical,dim_date,Calendar for Power BI and joins.,date_key,integer,Date as YYYYMMDD
+analytical,dim_date,Calendar for Power BI and joins.,calendar_date,date,Date
+analytical,dim_date,Calendar for Power BI and joins.,year,integer,Year
+analytical,dim_date,Calendar for Power BI and joins.,quarter,integer,Quarter
+analytical,dim_date,Calendar for Power BI and joins.,month_number,integer,"Month, 1 to 12"
+analytical,dim_date,Calendar for Power BI and joins.,day_of_week,integer,1 is Monday
+analytical,dim_date,Calendar for Power BI and joins.,month_name,text,Month name
+analytical,dim_date,Calendar for Power BI and joins.,year_month,text,Year and month
+analytical,dim_date,Calendar for Power BI and joins.,day_name,text,Day name
+analytical,dim_date,Calendar for Power BI and joins.,week_start_date,date,Monday of the week
+analytical,dim_date,Calendar for Power BI and joins.,is_weekend,boolean,Saturday or Sunday
+analytical,pageviews_daily,Daily views with date key and language.,date_key,integer,Date as YYYYMMDD
+analytical,pageviews_daily,Daily views with date key and language.,observation_date,date,Day in Coordinated Universal Time (UTC)
+analytical,pageviews_daily,Daily views with date key and language.,entity_id,text,Identifier in entities
+analytical,pageviews_daily,Daily views with date key and language.,article_id,integer,"Wikipedia page ID, unique within a language edition"
+analytical,pageviews_daily,Daily views with date key and language.,wiki_project,text,"Wikipedia edition, for example en.wikipedia"
+analytical,pageviews_daily,Daily views with date key and language.,language_edition,text,"Language code. Shows the language read, not the reader’s location"
+analytical,pageviews_daily,Daily views with date key and language.,article_title,text,Exact article title used in the request
+analytical,pageviews_daily,Daily views with date key and language.,pageviews,integer,Requests to open the article. Not people
+analytical,pageviews_weekly,"Weekly views, Monday to Sunday.",article_id,integer,"Wikipedia page ID, unique within a language edition"
+analytical,pageviews_weekly,"Weekly views, Monday to Sunday.",entity_id,text,Identifier in entities
+analytical,pageviews_weekly,"Weekly views, Monday to Sunday.",wiki_project,text,"Wikipedia edition, for example en.wikipedia"
+analytical,pageviews_weekly,"Weekly views, Monday to Sunday.",week_start_date,date,Monday of the week
+analytical,pageviews_weekly,"Weekly views, Monday to Sunday.",observed_days,integer,Days with data
+analytical,pageviews_weekly,"Weekly views, Monday to Sunday.",weekly_views,integer,Total. Blank unless all seven days were observed
+analytical,peer_daily,"Daily views of the four series, aligned to premiere and finale.",date_key,integer,Date as YYYYMMDD
+analytical,peer_daily,"Daily views of the four series, aligned to premiere and finale.",observation_date,date,Day in Coordinated Universal Time (UTC)
+analytical,peer_daily,"Daily views of the four series, aligned to premiere and finale.",entity_id,text,Identifier in entities
+analytical,peer_daily,"Daily views of the four series, aligned to premiere and finale.",article_id,integer,"Wikipedia page ID, unique within a language edition"
+analytical,peer_daily,"Daily views of the four series, aligned to premiere and finale.",wiki_project,text,"Wikipedia edition, for example en.wikipedia"
+analytical,peer_daily,"Daily views of the four series, aligned to premiere and finale.",language_edition,text,"Language code. Shows the language read, not the reader’s location"
+analytical,peer_daily,"Daily views of the four series, aligned to premiere and finale.",article_title,text,Exact article title used in the request
+analytical,peer_daily,"Daily views of the four series, aligned to premiere and finale.",pageviews,integer,Requests to open the article. Not people
+analytical,peer_daily,"Daily views of the four series, aligned to premiere and finale.",premiere,date,First release date
+analytical,peer_daily,"Daily views of the four series, aligned to premiere and finale.",finale,date,Last release date of the season
+analytical,peer_daily,"Daily views of the four series, aligned to premiere and finale.",release_cadence,text,How episodes were released. “batch” means all at once
+analytical,peer_daily,"Daily views of the four series, aligned to premiere and finale.",premiere_day,integer,Days since premiere. Premiere day is 0
+analytical,peer_daily,"Daily views of the four series, aligned to premiere and finale.",finale_day,integer,Days since finale. Finale day is 0
+analytical,peer_windows,28-day totals after premiere and after finale.,entity_id,text,Identifier in entities
+analytical,peer_windows,28-day totals after premiere and after finale.,article_id,integer,"Wikipedia page ID, unique within a language edition"
+analytical,peer_windows,28-day totals after premiere and after finale.,release_cadence,text,How episodes were released. “batch” means all at once
+analytical,peer_windows,28-day totals after premiere and after finale.,alignment,text,Counted from premiere or finale
+analytical,peer_windows,28-day totals after premiere and after finale.,block,integer,"Position in sequence, starting at 0"
+analytical,peer_windows,28-day totals after premiere and after finale.,start_day,integer,First day of the block
+analytical,peer_windows,28-day totals after premiere and after finale.,end_day,integer,Last day of the block
+analytical,peer_windows,28-day totals after premiere and after finale.,observed_days,integer,Days with data
+analytical,peer_windows,28-day totals after premiere and after finale.,views,integer,Total. Blank unless all 28 days were observed
+analytical,peer_windows,28-day totals after premiere and after finale.,index_vs_first_block,decimal,First block of the same series and alignment = 100
+analytical,series_headlines,One row of headline measures for the series article.,first_84_days,integer,Views in days 1 to 84
+analytical,series_headlines,One row of headline measures for the series article.,block_2_growth_percent,decimal,Second 28 days compared with the first
+analytical,series_headlines,One row of headline measures for the series article.,peak_utc_date,date,Busiest day in the first 84
+analytical,series_headlines,One row of headline measures for the series article.,peak_views,integer,Views on that day
+analytical,series_headlines,One row of headline measures for the series article.,premiere_to_peak_days,integer,Days from premiere to peak
+analytical,series_headlines,One row of headline measures for the series article.,finale_to_peak_days,integer,Days from finale to peak
+analytical,actor_daily,The two leads and the series on the same 373 days.,date_key,integer,Date as YYYYMMDD
+analytical,actor_daily,The two leads and the series on the same 373 days.,observation_date,date,Day in Coordinated Universal Time (UTC)
+analytical,actor_daily,The two leads and the series on the same 373 days.,entity_id,text,Identifier in entities
+analytical,actor_daily,The two leads and the series on the same 373 days.,article_id,integer,"Wikipedia page ID, unique within a language edition"
+analytical,actor_daily,The two leads and the series on the same 373 days.,actor_views,integer,Views of the actor’s article
+analytical,actor_daily,The two leads and the series on the same 373 days.,series_views,integer,Views of the series article that day
+analytical,actor_daily,The two leads and the series on the same 373 days.,same_day_actor_to_series_ratio,decimal,Actor views divided by series views
+analytical,actor_monthly,"Actor and series views by complete month, January to November 2026.",entity_id,text,Identifier in entities
+analytical,actor_monthly,"Actor and series views by complete month, January to November 2026.",month_start,date,First day of the month
+analytical,actor_monthly,"Actor and series views by complete month, January to November 2026.",observed_days,integer,Days with data
+analytical,actor_monthly,"Actor and series views by complete month, January to November 2026.",actor_views,integer,Views of the actor’s article
+analytical,actor_monthly,"Actor and series views by complete month, January to November 2026.",series_views,integer,Views of the series article
+analytical,actor_monthly,"Actor and series views by complete month, January to November 2026.",actor_to_series_ratio,decimal,Can rise simply because series traffic falls
+analytical,actor_sensitivity,Totals for the two leads after removing the same busy dates from both.,scenario_order,integer,Display order
+analytical,actor_sensitivity,Totals for the two leads after removing the same busy dates from both.,dates_removed,text,"Dates left out, 2026"
+analytical,actor_sensitivity,Totals for the two leads after removing the same busy dates from both.,hudson_williams,integer,Total article views
+analytical,actor_sensitivity,Totals for the two leads after removing the same busy dates from both.,connor_storrie,integer,Total article views
+analytical,event_windows,"Traffic around each event. Describes timing, not cause.",event_id,text,Identifier in publicity_events
+analytical,event_windows,"Traffic around each event. Describes timing, not cause.",event_date,date,Local date of the event
+analytical,event_windows,"Traffic around each event. Describes timing, not cause.",event,text,Short description
+analytical,event_windows,"Traffic around each event. Describes timing, not cause.",event_type,text,Classification
+analytical,event_windows,"Traffic around each event. Describes timing, not cause.",entity_id,text,Identifier in entities
+analytical,event_windows,"Traffic around each event. Describes timing, not cause.",baseline_views,integer,Views from five to two days before
+analytical,event_windows,"Traffic around each event. Describes timing, not cause.",event_views,integer,Views from one day before to two days after
+analytical,event_windows,"Traffic around each event. Describes timing, not cause.",percent_change,decimal,Event window compared with baseline
+analytical,song_windows,Views of the featured song’s article around episode four.,window_role,text,comparison or event
+analytical,song_windows,Views of the featured song’s article around episode four.,start_date,date,First day
+analytical,song_windows,Views of the featured song’s article around episode four.,end_date,date,Last day
+analytical,song_windows,Views of the featured song’s article around episode four.,observed_days,integer,Days with data
+analytical,song_windows,Views of the featured song’s article around episode four.,views,integer,Total
+analytical,song_windows,Views of the featured song’s article around episode four.,event_to_comparison_multiplier,decimal,Event total divided by comparison total
+analytical,european_release,Series article views around the February 6 European release.,language_edition,text,"Language code. Shows the language read, not the reader’s location"
+analytical,european_release,Series article views around the February 6 European release.,feb_1_to_4,integer,"Views, February 1–4"
+analytical,european_release,Series article views around the February 6 European release.,feb_5_to_8,integer,"Views, February 5–8"
+analytical,european_release,Series article views around the February 6 European release.,percent_change,decimal,Change between the two
+analytical,european_release,Series article views around the February 6 European release.,percent_change_same_weekdays,decimal,February 5–8 compared with January 29–February 1

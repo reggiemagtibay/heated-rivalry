@@ -1,0 +1,169 @@
+/// 28-day totals after premiere and after finale.
+table peer_windows
+	lineageTag: 5fcb4e62-af5f-59a6-a662-6872752900ef
+
+	measure 'Complete Peer Block' =
+			IF(
+			    HASONEVALUE('peer_windows'[entity_id]) && COUNTROWS('peer_windows') = 1
+			        && SELECTEDVALUE('peer_windows'[observed_days]) = SELECTEDVALUE('peer_windows'[end_day]) - SELECTEDVALUE('peer_windows'[start_day]) + 1,
+			    SELECTEDVALUE('peer_windows'[views])
+			)
+		formatString: #,0
+		lineageTag: 9536415d-f4fb-4628-bd70-94e155ae2273
+
+	measure 'Launch Block 1' = CALCULATE([Complete Peer Block], 'peer_windows'[alignment] = "premiere", 'peer_windows'[block] = 0)
+		formatString: #,0
+		lineageTag: 883a883d-b138-414f-bacc-da597dac142d
+
+	measure 'Launch Block 2' = CALCULATE([Complete Peer Block], 'peer_windows'[alignment] = "premiere", 'peer_windows'[block] = 1)
+		formatString: #,0
+		lineageTag: f2df5c2c-4a47-42f8-a91f-2fa818d65812
+
+	measure 'Launch Block 3' = CALCULATE([Complete Peer Block], 'peer_windows'[alignment] = "premiere", 'peer_windows'[block] = 2)
+		formatString: #,0
+		lineageTag: f02f1524-6b4c-4cb6-8dd0-37599cc760a8
+
+	/// Fixed Heated Rivalry launch reference. Both blocks must be complete and the earlier total must be positive.
+	measure 'Launch Block Two Growth' =
+			CALCULATE(
+			    VAR BlockOne = [Launch Block 1]
+			    VAR BlockTwo = [Launch Block 2]
+			    RETURN IF(NOT ISBLANK(BlockOne) && NOT ISBLANK(BlockTwo), DIVIDE(BlockTwo - BlockOne, BlockOne)),
+			    entities[entity_id] = "TV001"
+			)
+		formatString: 0.00%
+		lineageTag: 5179923e-b31a-430c-93e1-cac104168562
+
+	measure 'Launch Attention Index' =
+			VAR Base = CALCULATE([Complete Peer Block], REMOVEFILTERS('peer_windows'[Period label]), 'peer_windows'[alignment] = "premiere", 'peer_windows'[block] = 0)
+			VAR CurrentBlock = CALCULATE([Complete Peer Block], 'peer_windows'[alignment] = "premiere")
+			RETURN DIVIDE(CurrentBlock * 100, Base)
+		formatString: 0.0
+		lineageTag: 8186968c-5a4e-49c4-a4a5-f65d610d58e1
+
+	measure 'Finale Days 1 to 28' = CALCULATE([Complete Peer Block], 'peer_windows'[alignment] = "finale", 'peer_windows'[block] = 0)
+		formatString: #,0
+		lineageTag: 21d7b45b-0ee0-4c27-85dd-ed277da40459
+
+	measure 'Finale Days 29 to 56' = CALCULATE([Complete Peer Block], 'peer_windows'[alignment] = "finale", 'peer_windows'[block] = 1)
+		formatString: #,0
+		lineageTag: 7febbd87-b332-4224-a335-0e4f25d30b65
+
+	measure 'Finale Persistence' = DIVIDE([Finale Days 29 to 56], [Finale Days 1 to 28])
+		formatString: 0.00%
+		lineageTag: e891046a-18e0-4b39-b4b8-07a8bd1585a9
+
+	measure 'Heated Rivalry block views' = CALCULATE([Complete Peer Block], KEEPFILTERS(entities[entity_id] = "TV001"), peer_windows[alignment] = "premiere")
+		formatString: #,0
+		lineageTag: a3cb0994-29b6-4604-8ce2-c24636843c49
+
+	measure 'Heated Rivalry index' = CALCULATE([Launch Attention Index], KEEPFILTERS(entities[entity_id] = "TV001"))
+		formatString: 0.0
+		lineageTag: 0607a559-7979-4e80-9eb3-fe092cd07bc3
+
+	measure 'Fellow Travelers index' = CALCULATE([Launch Attention Index], KEEPFILTERS(entities[entity_id] = "TV003"))
+		formatString: 0.0
+		lineageTag: 7958b5a6-5cb9-4495-8afb-2b4bf6b2beef
+
+	measure 'Off Campus index' = CALCULATE([Launch Attention Index], KEEPFILTERS(entities[entity_id] = "TV002"))
+		formatString: 0.0
+		lineageTag: ab20c0a8-b265-49df-8f73-e660e26a58f3
+
+	measure 'Heartstopper index' = CALCULATE([Launch Attention Index], KEEPFILTERS(entities[entity_id] = "TV004"))
+		formatString: 0.0
+		lineageTag: 7c16a16e-950b-46a2-b3bc-f116ab33c2d2
+
+	measure 'Peer series color' = SWITCH(SELECTEDVALUE(entities[entity_name]), "Heated Rivalry", "#E46A7D", "Fellow Travelers", "#80A9DB", "Off Campus", "#B9C0CB", "Heartstopper", "#8AA8A4", "#C0CBD5")
+		lineageTag: 9363684a-9dca-4f56-be9f-96c019d799a7
+
+	/// Identifier in entities
+	column entity_id
+		dataType: string
+		lineageTag: ffb5ff4c-2c8b-53ca-8a76-788a5079f428
+		summarizeBy: none
+		sourceColumn: entity_id
+
+	/// Wikipedia page ID, unique within a language edition
+	column article_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 6cb58639-370c-578c-a921-4f7528cd079b
+		summarizeBy: none
+		sourceColumn: article_id
+
+	/// How episodes were released. “batch” means all at once
+	column release_cadence
+		dataType: string
+		lineageTag: 70ec9f7a-abee-523f-b5d4-9ae5b401c12f
+		summarizeBy: none
+		sourceColumn: release_cadence
+
+	/// Counted from premiere or finale
+	column alignment
+		dataType: string
+		lineageTag: 8ec00356-0ef8-5e01-97b9-f7fd0c7986dc
+		summarizeBy: none
+		sourceColumn: alignment
+
+	/// Position in sequence, starting at 0
+	column block
+		dataType: int64
+		formatString: 0
+		lineageTag: 2bb22fb3-c4a7-5766-b4e9-74b306955233
+		summarizeBy: none
+		sourceColumn: block
+
+	/// First day of the block
+	column start_day
+		dataType: int64
+		formatString: 0
+		lineageTag: 3d05a117-68c7-582b-8043-4761131d2dda
+		summarizeBy: none
+		sourceColumn: start_day
+
+	/// Last day of the block
+	column end_day
+		dataType: int64
+		formatString: 0
+		lineageTag: ae1dbbd8-7d89-5c07-a865-106c430ec647
+		summarizeBy: none
+		sourceColumn: end_day
+
+	/// Days with data
+	column observed_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 2787e939-3976-52ca-be79-307fbd39a3a8
+		summarizeBy: none
+		sourceColumn: observed_days
+
+	/// Total. Blank unless all 28 days were observed
+	column views
+		dataType: int64
+		formatString: #,0
+		lineageTag: e988f63c-0376-5949-a860-b80867233a0e
+		summarizeBy: none
+		sourceColumn: views
+
+	/// First block of the same series and alignment = 100
+	column index_vs_first_block
+		dataType: double
+		lineageTag: 33220a62-4239-53fc-9aba-c3b61bc133a0
+		summarizeBy: none
+		sourceColumn: index_vs_first_block
+
+	column 'Period label' = SWITCH(peer_windows[block], 0, "Days 1–28", 1, "Days 29–56", 2, "Days 57–84", 3, "Days 85–112")
+		dataType: string
+		lineageTag: a7452856-9e6b-475e-a3ba-60a8d7691282
+		summarizeBy: none
+
+	partition peer_windows = m
+		mode: import
+		source =
+				let
+				    Source = ReadTable("analytical\peer_windows", "nZTdattAEIXv8xQh18OyO//7HqW3RrE3jYgrB0skzdt3JEMRVI5JwGDLaL6dc87MtmHqp49df4DuPPX7Y5t/ntuxdWPb7btDG/YNumP/a/jdhgkej6f9C4xTvLw7dB/QhsPyfXoc2/mtLQ8jvPXtfYR+OLQ/u7dx99Sfx2m3lN79+JlzAS9chYTgYXo/3bfXfjwd2gj303Mb7t9bezl+PMBTP3THBhkKoF8+RQoalJxT/gYpOBVEZ1RBFq8GzAnFEIu5uaJ8hfp6br/7dp47zBBtzR1GTc789Q7/sRatIhe5ziQhFzGJF69VlMIDtW+RcZbudFHvlkv8wUmrClfNWFAUvwUm8FBcls5NtKgCYSqkpQadhEs2XsgI5plZyeCxm/bPGxGzcsa1gddqVmFWJOMMZIm9ZkevLkylyjZgKzd2MqLPjt1KKLzD0E2eXAtltJgqdcQbhFUSka9ZyOXEmTUCR408RG61vvY8mjeX6D3lomLiElAnXxAEFiszJwyX4P73nOLooivtV2vWC2RZSUFyKvMCuWCmsN3kCmHDdC7VuHx67pbp0WsYBLWm2NqYsnkjpPItwsp0rMVUQGuSGE3E7DHwMQG3EGvTC1ZxA8rJjbLHAmGuLKYLhCFiLMTx/pVBLzkAtnb9Ws3K9Bgw0pCgiYXiPmCtGI1W2wZseF6yxJzZZ8deuYpiNIORwhgh5JBaBfUGYX3lcI4xgUKJ4ipbBhQFpeINxNpzN5kvp0RYwwhHi3K3u78="),
+				    Typed = Table.TransformColumnTypes(Source, {{"entity_id", type text}, {"article_id", Int64.Type}, {"release_cadence", type text}, {"alignment", type text}, {"block", Int64.Type}, {"start_day", Int64.Type}, {"end_day", Int64.Type}, {"observed_days", Int64.Type}, {"views", Int64.Type}, {"index_vs_first_block", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

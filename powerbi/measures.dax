@@ -1,0 +1,290 @@
+// DAX measures and calculated tables in Heated_Rivalry_Season_1.pbix.
+// Written out from the Power BI project files in powerbi/source.
+
+// ------------------------------------------------------------
+// actor_daily
+// ------------------------------------------------------------
+
+[Actor Views] =
+    IF(HASONEVALUE('actor_daily'[entity_id]), SUM('actor_daily'[actor_views]))
+// Format: #,0
+
+[Series Views on Actor Date] =
+    IF(COUNTROWS(VALUES('actor_daily'[observation_date])) = 1, SELECTEDVALUE('actor_daily'[series_views]))
+// Format: #,0
+
+[Actor to Series] =
+    IF(HASONEVALUE('actor_daily'[observation_date]), DIVIDE([Actor Views], [Series Views on Actor Date]))
+// Format: 0.00"x"
+
+[Hudson Williams Views] =
+    CALCULATE([Actor Views], entities[entity_id] = "ACT001")
+// Format: #,0
+
+[Hudson Williams Ratio] =
+    CALCULATE([Actor to Series], entities[entity_id] = "ACT001")
+// Format: 0.00"x"
+
+[Connor Storrie Views] =
+    CALCULATE([Actor Views], entities[entity_id] = "ACT002")
+// Format: #,0
+
+[Connor Storrie Ratio] =
+    CALCULATE([Actor to Series], entities[entity_id] = "ACT002")
+// Format: 0.00"x"
+
+// ------------------------------------------------------------
+// actor_monthly_ratio
+// ------------------------------------------------------------
+
+[Hudson Williams monthly ratio] =
+    IF(CONTAINS(VALUES(entities[entity_id]), entities[entity_id], "ACT001"), SELECTEDVALUE(actor_monthly_ratio[WilliamsRatio]))
+// Format: 0.00"×"
+
+[Connor Storrie monthly ratio] =
+    IF(CONTAINS(VALUES(entities[entity_id]), entities[entity_id], "ACT002"), SELECTEDVALUE(actor_monthly_ratio[StorrieRatio]))
+// Format: 0.00"×"
+
+[Equal article traffic] =
+    IF(HASONEVALUE(actor_monthly_ratio[Month]), 1)
+// Format: 0.00"×"
+
+// Calculated table
+actor_monthly_ratio =
+    ADDCOLUMNS(
+        DATATABLE("Month", STRING, "MonthOrder", INTEGER, {{"Jan", 1}, {"Feb", 2}, {"Mar", 3}, {"Apr", 4}, {"May", 5}, {"Jun", 6}, {"Jul", 7}, {"Aug", 8}, {"Sep", 9}, {"Oct", 10}, {"Nov", 11}}),
+        "WilliamsRatio", VAR FirstDay = DATE(2026, [MonthOrder], 1) RETURN CALCULATE(DIVIDE(SUM(actor_daily[actor_views]), SUM(actor_daily[series_views])), actor_daily[entity_id] = "ACT001", actor_daily[observation_date] >= FirstDay, actor_daily[observation_date] <= EOMONTH(FirstDay, 0)),
+        "StorrieRatio", VAR FirstDay = DATE(2026, [MonthOrder], 1) RETURN CALCULATE(DIVIDE(SUM(actor_daily[actor_views]), SUM(actor_daily[series_views])), actor_daily[entity_id] = "ACT002", actor_daily[observation_date] >= FirstDay, actor_daily[observation_date] <= EOMONTH(FirstDay, 0))
+    )
+
+// ------------------------------------------------------------
+// google_trends_daily
+// ------------------------------------------------------------
+
+[Relative Search Interest] =
+    IF(HASONEVALUE('google_trends_daily'[query_group]) && HASONEVALUE('google_trends_daily'[topic_id]) && HASONEVALUE('google_trends_daily'[observation_date]), SELECTEDVALUE('google_trends_daily'[interest_index]))
+// Format: #,0
+
+[Launch Search Index] =
+    CALCULATE([Relative Search Interest], 'google_trends_daily'[query_group] = "T3a")
+// Format: #,0
+
+// ------------------------------------------------------------
+// google_trends_regions
+// ------------------------------------------------------------
+
+[Regional Search Interest] =
+    IF(HASONEVALUE('google_trends_regions'[query_group]) && HASONEVALUE('google_trends_regions'[topic_id]) && HASONEVALUE('google_trends_regions'[region_label]), SELECTEDVALUE('google_trends_regions'[interest_index]))
+// Format: #,0
+
+[Scored Regional Labels] =
+    IF(HASONEVALUE('google_trends_regions'[query_group]), COUNT('google_trends_regions'[interest_index]))
+// Format: #,0
+
+[Regional Labels] =
+    IF(HASONEVALUE('google_trends_regions'[query_group]), DISTINCTCOUNT('google_trends_regions'[region_label]))
+// Format: #,0
+
+// ------------------------------------------------------------
+// pageviews_daily
+// ------------------------------------------------------------
+
+[Article Views] =
+    SUM('pageviews_daily'[pageviews])
+// Format: #,0
+
+// Require one eligible nonblank article observation on each selected calendar date. Count a genuine zero as observed.
+[Complete Article Window] =
+    VAR Days = VALUES(dim_date[calendar_date])
+    VAR DateValues = ADDCOLUMNS(
+        Days,
+        "@Views", CALCULATE([Article Views]),
+        "@Rows", CALCULATE(COUNT(pageviews_daily[pageviews]))
+    )
+    VAR Observed = FILTER(DateValues, NOT ISBLANK([@Views]) && [@Rows] = 1)
+    RETURN IF(HASONEVALUE(pageviews_daily[article_id]) && COUNTROWS(Days) > 0 && COUNTROWS(Observed) = COUNTROWS(Days), SUMX(Observed, [@Views]))
+// Format: #,0
+
+[Series Launch Views] =
+    CALCULATE([Article Views], 'pageviews_daily'[entity_id] = "TV001", 'pageviews_daily'[language_edition] = "en", KEEPFILTERS(DATESBETWEEN(dim_date[calendar_date], DATE(2025,11,28), DATE(2026,2,19))))
+// Format: #,0
+
+[First 84 Days] =
+    CALCULATE([Complete Article Window], 'pageviews_daily'[entity_id] = "TV001", 'pageviews_daily'[language_edition] = "en", FILTER(ALL(dim_date), dim_date[calendar_date] >= DATE(2025,11,28) && dim_date[calendar_date] <= DATE(2026,2,19)))
+// Format: #,0
+
+[Finale Weekend Views] =
+    CALCULATE([Complete Article Window], 'pageviews_daily'[entity_id] = "TV001", 'pageviews_daily'[language_edition] = "en", FILTER(ALL(dim_date), dim_date[calendar_date] >= DATE(2025,12,26) && dim_date[calendar_date] <= DATE(2025,12,28)))
+// Format: #,0
+
+[Edition Views] =
+    CALCULATE([Article Views], 'pageviews_daily'[entity_id] = "TV001", KEEPFILTERS(DATESBETWEEN(dim_date[calendar_date], DATE(2025,12,25), DATE(2026,6,30))))
+// Format: #,0
+
+[Series Comparison Views] =
+    CALCULATE([Article Views], 'pageviews_daily'[entity_id] = "TV001", 'pageviews_daily'[language_edition] = "en", KEEPFILTERS(DATESBETWEEN(dim_date[calendar_date], DATE(2025,12,8), DATE(2026,12,15))))
+// Format: #,0
+
+[Editorial event change] =
+    VAR EventDate = SELECTEDVALUE(dim_date[calendar_date])
+    VAR BaselineViews =
+        CALCULATE([Complete Article Window], FILTER(ALL(dim_date), dim_date[calendar_date] >= EventDate - 5 && dim_date[calendar_date] <= EventDate - 2))
+    VAR EventViews =
+        CALCULATE([Complete Article Window], FILTER(ALL(dim_date), dim_date[calendar_date] >= EventDate - 1 && dim_date[calendar_date] <= EventDate + 2))
+    RETURN IF(NOT ISBLANK(EventDate) && BaselineViews > 0 && NOT ISBLANK(EventViews), DIVIDE(EventViews - BaselineViews, BaselineViews))
+// Format: +0%;−0%;0%
+
+[Williams event change] =
+    CALCULATE([Editorial event change], KEEPFILTERS(pageviews_daily[article_id] = 81745249))
+// Format: +0%;−0%;0%
+
+[Storrie event change] =
+    CALCULATE([Editorial event change], KEEPFILTERS(pageviews_daily[article_id] = 81719589))
+// Format: +0%;−0%;0%
+
+[Series event change] =
+    CALCULATE([Editorial event change], KEEPFILTERS(pageviews_daily[article_id] = 81495353))
+// Format: +0%;−0%;0%
+
+// ------------------------------------------------------------
+// peer_trajectory
+// ------------------------------------------------------------
+
+[Heated Rivalry trajectory] =
+    IF(CONTAINS(VALUES(entities[entity_id]), entities[entity_id], "TV001"), SELECTEDVALUE(peer_trajectory[TV001Index]))
+// Format: 0.0
+
+[Fellow Travelers trajectory] =
+    IF(CONTAINS(VALUES(entities[entity_id]), entities[entity_id], "TV003"), SELECTEDVALUE(peer_trajectory[TV003Index]))
+// Format: 0.0
+
+[Off Campus trajectory] =
+    IF(CONTAINS(VALUES(entities[entity_id]), entities[entity_id], "TV002"), SELECTEDVALUE(peer_trajectory[TV002Index]))
+// Format: 0.0
+
+[Heartstopper trajectory] =
+    IF(CONTAINS(VALUES(entities[entity_id]), entities[entity_id], "TV004"), SELECTEDVALUE(peer_trajectory[TV004Index]))
+// Format: 0.0
+
+// Calculated table
+peer_trajectory =
+    ADDCOLUMNS(
+        DATATABLE("Period", STRING, "PeriodOrder", INTEGER, {{"Days 1–28", 1}, {"Days 29–56", 2}, {"Days 57–84", 3}, {"Days 85–112", 4}}),
+        "TV001Index", VAR Position = [PeriodOrder] - 1 RETURN CALCULATE(MAX(peer_windows[index_vs_first_block]), peer_windows[entity_id] = "TV001", peer_windows[alignment] = "premiere", peer_windows[block] = Position),
+        "TV003Index", VAR Position = [PeriodOrder] - 1 RETURN CALCULATE(MAX(peer_windows[index_vs_first_block]), peer_windows[entity_id] = "TV003", peer_windows[alignment] = "premiere", peer_windows[block] = Position),
+        "TV002Index", VAR Position = [PeriodOrder] - 1 RETURN CALCULATE(MAX(peer_windows[index_vs_first_block]), peer_windows[entity_id] = "TV002", peer_windows[alignment] = "premiere", peer_windows[block] = Position),
+        "TV004Index", VAR Position = [PeriodOrder] - 1 RETURN CALCULATE(MAX(peer_windows[index_vs_first_block]), peer_windows[entity_id] = "TV004", peer_windows[alignment] = "premiere", peer_windows[block] = Position)
+    )
+
+// ------------------------------------------------------------
+// peer_windows
+// ------------------------------------------------------------
+
+[Complete Peer Block] =
+    IF(
+        HASONEVALUE('peer_windows'[entity_id]) && COUNTROWS('peer_windows') = 1
+            && SELECTEDVALUE('peer_windows'[observed_days]) = SELECTEDVALUE('peer_windows'[end_day]) - SELECTEDVALUE('peer_windows'[start_day]) + 1,
+        SELECTEDVALUE('peer_windows'[views])
+    )
+// Format: #,0
+
+[Launch Block 1] =
+    CALCULATE([Complete Peer Block], 'peer_windows'[alignment] = "premiere", 'peer_windows'[block] = 0)
+// Format: #,0
+
+[Launch Block 2] =
+    CALCULATE([Complete Peer Block], 'peer_windows'[alignment] = "premiere", 'peer_windows'[block] = 1)
+// Format: #,0
+
+[Launch Block 3] =
+    CALCULATE([Complete Peer Block], 'peer_windows'[alignment] = "premiere", 'peer_windows'[block] = 2)
+// Format: #,0
+
+// Fixed Heated Rivalry launch reference. Both blocks must be complete and the earlier total must be positive.
+[Launch Block Two Growth] =
+    CALCULATE(
+        VAR BlockOne = [Launch Block 1]
+        VAR BlockTwo = [Launch Block 2]
+        RETURN IF(NOT ISBLANK(BlockOne) && NOT ISBLANK(BlockTwo), DIVIDE(BlockTwo - BlockOne, BlockOne)),
+        entities[entity_id] = "TV001"
+    )
+// Format: 0.00%
+
+[Launch Attention Index] =
+    VAR Base = CALCULATE([Complete Peer Block], REMOVEFILTERS('peer_windows'[Period label]), 'peer_windows'[alignment] = "premiere", 'peer_windows'[block] = 0)
+    VAR CurrentBlock = CALCULATE([Complete Peer Block], 'peer_windows'[alignment] = "premiere")
+    RETURN DIVIDE(CurrentBlock * 100, Base)
+// Format: 0.0
+
+[Finale Days 1 to 28] =
+    CALCULATE([Complete Peer Block], 'peer_windows'[alignment] = "finale", 'peer_windows'[block] = 0)
+// Format: #,0
+
+[Finale Days 29 to 56] =
+    CALCULATE([Complete Peer Block], 'peer_windows'[alignment] = "finale", 'peer_windows'[block] = 1)
+// Format: #,0
+
+[Finale Persistence] =
+    DIVIDE([Finale Days 29 to 56], [Finale Days 1 to 28])
+// Format: 0.00%
+
+[Heated Rivalry block views] =
+    CALCULATE([Complete Peer Block], KEEPFILTERS(entities[entity_id] = "TV001"), peer_windows[alignment] = "premiere")
+// Format: #,0
+
+[Heated Rivalry index] =
+    CALCULATE([Launch Attention Index], KEEPFILTERS(entities[entity_id] = "TV001"))
+// Format: 0.0
+
+[Fellow Travelers index] =
+    CALCULATE([Launch Attention Index], KEEPFILTERS(entities[entity_id] = "TV003"))
+// Format: 0.0
+
+[Off Campus index] =
+    CALCULATE([Launch Attention Index], KEEPFILTERS(entities[entity_id] = "TV002"))
+// Format: 0.0
+
+[Heartstopper index] =
+    CALCULATE([Launch Attention Index], KEEPFILTERS(entities[entity_id] = "TV004"))
+// Format: 0.0
+
+[Peer series color] =
+    SWITCH(SELECTEDVALUE(entities[entity_name]), "Heated Rivalry", "#E46A7D", "Fellow Travelers", "#80A9DB", "Off Campus", "#B9C0CB", "Heartstopper", "#8AA8A4", "#C0CBD5")
+
+// ------------------------------------------------------------
+// series_headlines
+// ------------------------------------------------------------
+
+[Premiere to Peak] =
+    SELECTEDVALUE('series_headlines'[premiere_to_peak_days])
+// Format: #,0
+
+[Finale to Peak] =
+    SELECTEDVALUE('series_headlines'[finale_to_peak_days])
+// Format: #,0
+
+[Peak Article Views] =
+    SELECTEDVALUE('series_headlines'[peak_views])
+// Format: #,0
+
+// ------------------------------------------------------------
+// song_windows
+// ------------------------------------------------------------
+
+[Song Window Views] =
+    IF(COUNTROWS('song_windows') = 1 && SELECTEDVALUE('song_windows'[observed_days]) = 4, SELECTEDVALUE('song_windows'[views]))
+// Format: #,0
+
+[Song Window Multiple] =
+    VAR EventViews = CALCULATE([Song Window Views], 'song_windows'[window_role] = "event")
+    VAR ComparisonViews = CALCULATE([Song Window Views], 'song_windows'[window_role] = "comparison")
+    RETURN DIVIDE(EventViews, ComparisonViews)
+// Format: 0.00"x"
+
+// ------------------------------------------------------------
+// wikipedia_pageviews_monthly
+// ------------------------------------------------------------
+
+[Publishing Article Views] =
+    SUM(wikipedia_pageviews_monthly[pageviews])
+// Format: #,0

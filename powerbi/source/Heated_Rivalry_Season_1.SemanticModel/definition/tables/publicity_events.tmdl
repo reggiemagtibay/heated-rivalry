@@ -1,0 +1,67 @@
+/// Dated appearances, announcements and news. Chosen in hindsight.
+table publicity_events
+	lineageTag: 09d17c46-a7d5-5b12-9dbe-59c1ec58905d
+
+	/// Identifier
+	column event_id
+		dataType: string
+		lineageTag: f78bacf3-37a7-5337-87db-fde7046ce6ef
+		summarizeBy: none
+		sourceColumn: event_id
+
+	/// Local date of the event
+	column event_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: c6e8cdd9-2da1-5026-a224-d6949629d22a
+		summarizeBy: none
+		sourceColumn: event_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Who or what it concerned
+	column subject
+		dataType: string
+		lineageTag: d351108d-520e-5c28-afb0-0f8bc42ecee7
+		summarizeBy: none
+		sourceColumn: subject
+
+	/// Short description
+	column event
+		dataType: string
+		lineageTag: 46d416a0-09f4-57b5-9351-0af158e9c2be
+		summarizeBy: none
+		sourceColumn: event
+
+	/// Classification used in the analysis
+	column event_type
+		dataType: string
+		lineageTag: 21bfdb17-9f81-561d-b659-b8df6b88c2e0
+		summarizeBy: none
+		sourceColumn: event_type
+
+	/// Number in the report’s source list. Blank if the source is not in the report
+	column report_reference
+		dataType: int64
+		formatString: 0
+		lineageTag: 39a53b31-10f0-505c-95f9-265890e9a8db
+		summarizeBy: none
+		sourceColumn: report_reference
+
+	/// Address of the source
+	column source_url
+		dataType: string
+		lineageTag: 76109e17-de07-5875-9d80-be015904f192
+		summarizeBy: none
+		sourceColumn: source_url
+
+	partition publicity_events = m
+		mode: import
+		source =
+				let
+				    Source = ReadTable("source\publicity_events", "jZbbcts2EIbv+xQYXxPiyTr1Lkk7yUzTNFN7ppeZFbEiYePAAqBU5em7AGWdaE/iC5kjkdzv3/2xu7hDE75JkWG6EBAw88PmCZswfnX8IRx6zBz21oVvDrfo0DR0px1cg98Gp375WpRZVVRzXla8WGefkN4k2N9yB8odskcHUqFjvrN7w8TgpGkZGPbl02e2cRZEAz5kHp1Ez3pntQ3SmizrQuj9r3newGwjldpYcGLWWJ3rwcsmbzpwgW8oVt6lgNyNATmRGREcNM98j4ErbPkWpQ/cB4egKTxvQRpPuPWirOv1qs5JQ3XSUFa3Gh6wsUYwj+CtIXhDIRoUU+ryhL3f72cbVEqjkDBrIA8dEovAvHfofd442CFvHaJRsu2C57cyUjBe8X1H+eOtshtQXFtNNRk0J6AgzYA+steRfcGLkhfL7NMgIuU/lDQJ2mePHbJHa2IQ9kBFyKQRcifFAIpB3yM4iAUtz+xEIpQ02CswGFLSO4qbxyB5UebFMt9KRxlV1j7zLsXj+2M8yn/fSeRhcAYdATvkYxge70Jh0As4eB5GJh6NQbUBF53Bn6TWB74FpayJ0u5P0gjwvQ0dU0Tns49WCTTsI6UlVQA95QVSEZ6sNOFKWnGS1qbH2vRUEkaJQJtTNo11RGGJAieSjq8nu0UbDX08CxF2ixqoNtDQczzsIu/8zFtlH9Jr2cP42uwzFZh9iaLfqkH10zUo68saoJZEyhsF7hknTqLc8huF54ooupePldjL0JHv6EPjAV2y1uKsZzGx1m/+3wEcioq5wezh8Ias6vpY7DW08J20JVVb8B1VLb/NuXh592gQEgiGH28mG+EzwS1PcNX80hx/qYPuZcNIbNMxh4rQpq5Yn6jwP+oXYZd4XhJczSeNZZJEIyZWsWPolLvVEa/i1eoS7+4B6HTQIRjNwD7LHWassz72nM3hxS93rzAvTsyxbqls6BK3wb2fJNEbdeuGW6tT1Mi6PrLOCffWt6/gsgY02rdsvLxug6+07/TJE/MNUES2it4K3FnhZGvjbdRV6LxtsG1JSmzcVb1cpcZNh/tEfn+Z5T8xsI+g4JUsrq74IAQZBhHtOBuecx8OCs+2vMqen9T7hl7TxGkpKBe4GQKfV+WiTpTlibIub8fL3QcwQGPCsIcmDgT2bk/Z8hnTNKdYQxNXW3O4exk3jqZRa2TqdfX9SYo0WxsTGodNSuxysSjn82piY6RhE9/hBAdqZykkhxRybAHlgv7TgJSmUYOQKfHUaYQDDVFLddSy5GTxG6/8Tu2bGUtjdmzGFw655K6qqxIEVLiTnn6BBgTqw9gaMBqPRlyScyRM19WiWBYrfo7jCas+YdHlbav6Qo+xxu7QQYtsSxObfQUnfWYuf8ioj1xyHaCzNrFQ+0cXqB5x/o5Tw//QHOQs1D2lu1zfr6rFslzOuqBpYypfxtqaU4e9SeEHWlNCPGPvXPAsJtS/mcb6Cvdp8OEpNs2LTrbOi8XkjFFHpVa13fLN8P17Q0Ydl4w4g3ex3uSL5khBX5IAjBQ8MW/inCat0sdthMN4GdfH6I35SVhdXJ7GP+Lse+ipuMwPWsswPZZV8RNi6uJHwzq+d9r00hSMk9yKgU5UrA2XpAT4Nu6LyUQ0C2mv63hPI1fxQAsY8qFvbNoZX/axKPI4FMvitX3r/U615KzTmhgNc1m/87ZYnQ9vTwuFppXkqc/joc+jTXIn8j4v4l+5Wq9n6Wq+qMvRRP8D"),
+				    Typed = Table.TransformColumnTypes(Source, {{"event_id", type text}, {"event_date", type date}, {"subject", type text}, {"event", type text}, {"event_type", type text}, {"report_reference", Int64.Type}, {"source_url", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

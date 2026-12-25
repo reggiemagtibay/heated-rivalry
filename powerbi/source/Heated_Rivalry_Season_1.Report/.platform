@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Heated_Rivalry_Season_1"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ec92e71b-2262-5499-94ed-675a7765bb26"
+  }
+}

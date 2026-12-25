@@ -1,0 +1,21 @@
+/// Leave blank to use the data stored inside this file. To load your own copy, enter the full path of the data\season-1 folder.
+expression DataFolder = "" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=false]
+	lineageTag: cbc30f97-3414-530a-a2ad-8e615ddf7959
+
+	annotation PBI_ResultType = Text
+
+/// Reads one CSV table, either from DataFolder or from the compressed copy stored in the query.
+expression ReadTable =
+		(name as text, embedded as text) as table =>
+		    let
+		        Bytes = if DataFolder = null or DataFolder = "" then
+		            Binary.Decompress(Binary.FromText(embedded, BinaryEncoding.Base64), Compression.Deflate)
+		            else File.Contents(DataFolder & "\" & name & ".csv"),
+		        Rows = Csv.Document(Bytes, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		        Headed = Table.PromoteHeaders(Rows, [PromoteAllScalars = true]),
+		        Blanks = Table.ReplaceValue(Headed, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headed))
+		    in
+		        Blanks
+	lineageTag: 03848df3-55ac-53bd-9dcc-2d00cf058f51
+
+	annotation PBI_ResultType = Function

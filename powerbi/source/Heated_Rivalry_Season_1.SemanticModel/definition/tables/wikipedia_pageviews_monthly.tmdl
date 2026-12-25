@@ -1,0 +1,51 @@
+/// Monthly views of the author and novel articles, January to August 2026.
+table wikipedia_pageviews_monthly
+	lineageTag: 3e1614c9-1c19-505a-806c-e7409a8b6c62
+
+	measure 'Publishing Article Views' = SUM(wikipedia_pageviews_monthly[pageviews])
+		formatString: #,0
+		lineageTag: f3ad9a5f-e7ea-421b-b406-2a3e5a5eedef
+
+	/// First day of the month
+	column month_start
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 98776b3d-b785-54de-9bf8-cd53cf15830d
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Identifier in entities
+	column entity_id
+		dataType: string
+		lineageTag: e91f8b96-cd5f-582a-aae5-1c75db8796dc
+		summarizeBy: none
+		sourceColumn: entity_id
+
+	/// Wikipedia page ID, unique within a language edition
+	column article_id
+		dataType: int64
+		formatString: 0
+		lineageTag: a137e7d0-8074-586c-8030-94f122c991ec
+		summarizeBy: none
+		sourceColumn: article_id
+
+	/// Requests to open the article. Not people
+	column pageviews
+		dataType: int64
+		formatString: #,0
+		lineageTag: 86ee9bed-ae11-5248-9cc9-42155aa8810a
+		summarizeBy: none
+		sourceColumn: pageviews
+
+	partition wikipedia_pageviews_monthly = m
+		mode: import
+		source =
+				let
+				    Source = ReadTable("source\wikipedia_pageviews_monthly", "ddHLakIxEAbgvc+Swkwyl8zSrgouDoiuRfTQHrBWNCi+vREjBNJASCbwMWT+/P4d08/mkrbn5MZjmtJ9M+1dvk27w/gsT9vv8TqNt8vMg5cPwLzcfL36GpaQq4ge0YhcsIARC/IdhKpKbxR6CFiNCqIOYjODYrhnSPndR3rP1uitGO0YH1G5mNjrIyJWR/Q5DIuXMGOy6LwIANQBNQRZiLWOpyF5R66zaQSjYaiTaQRBNKlzaUQAYKxTaacJ+agz+Wfe/I+zBw=="),
+				    Typed = Table.TransformColumnTypes(Source, {{"month_start", type date}, {"entity_id", type text}, {"article_id", Int64.Type}, {"pageviews", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

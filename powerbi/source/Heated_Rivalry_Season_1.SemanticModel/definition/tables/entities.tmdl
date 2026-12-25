@@ -1,0 +1,35 @@
+/// People, series and works in the study.
+table entities
+	lineageTag: c4a09ddc-b9d6-57a3-aea4-ec63e8d9fba1
+
+	/// Identifier used across all tables
+	column entity_id
+		dataType: string
+		lineageTag: e64a4678-cc34-509b-880a-740e66b85012
+		summarizeBy: none
+		sourceColumn: entity_id
+
+	/// Name
+	column entity_name
+		dataType: string
+		lineageTag: de47ba5c-036a-53b6-bb65-e289d9473287
+		summarizeBy: none
+		sourceColumn: entity_name
+
+	/// actor, author, novel, series or song
+	column entity_type
+		dataType: string
+		lineageTag: 892d7b64-b1ac-529f-af95-bdc685c381ef
+		summarizeBy: none
+		sourceColumn: entity_type
+
+	partition entities = m
+		mode: import
+		source =
+				let
+				    Source = ReadTable("source\entities", "ZY7NCsJADITvfYocFfbg3wtoQRSRQrvqUYKNdiHdLbup0rd3WykonjLkS2aGrBjprqZU9FEWaxq1dA0l61TPZnO1a8vgLFwMs8E6KLyJ8x+4UKmz1nko4sobGtlJ77K8/83xVhFDTjEGW6ki3GTZYbAlFCohN09k38HEuifxVA0jOZ6KfdpfrZlBKgJdGfsIUERZYDSLjR6JPv8bqUCxSBjYQmX3O6RYN2343i/VlpjdC7THmEb+h656Ry9BXNOQH8kb"),
+				    Typed = Table.TransformColumnTypes(Source, {{"entity_id", type text}, {"entity_name", type text}, {"entity_type", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

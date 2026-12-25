@@ -1,0 +1,62 @@
+/// Weekly views, Monday to Sunday.
+table pageviews_weekly
+	lineageTag: d1541069-0e40-5f8c-a90b-ffaa797bb037
+
+	/// Wikipedia page ID, unique within a language edition
+	column article_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 04ddb4c9-b784-51be-bf6b-9935035c4b30
+		summarizeBy: none
+		sourceColumn: article_id
+
+	/// Identifier in entities
+	column entity_id
+		dataType: string
+		lineageTag: 82bb4be6-8fda-5d71-9e35-c391c17a76ce
+		summarizeBy: none
+		sourceColumn: entity_id
+
+	/// Wikipedia edition, for example en.wikipedia
+	column wiki_project
+		dataType: string
+		lineageTag: b94ccbc7-0377-56dc-a9ff-504a5b5becd0
+		summarizeBy: none
+		sourceColumn: wiki_project
+
+	/// Monday of the week
+	column week_start_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: fed55759-b2e2-5875-8a9d-5b2e61d9ee8c
+		summarizeBy: none
+		sourceColumn: week_start_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Days with data
+	column observed_days
+		dataType: int64
+		formatString: 0
+		lineageTag: d37a4195-0453-5990-8b88-2d206b3aea2f
+		summarizeBy: none
+		sourceColumn: observed_days
+
+	/// Total. Blank unless all seven days were observed
+	column weekly_views
+		dataType: int64
+		formatString: #,0
+		lineageTag: da9d9790-5330-5180-90e1-6a74a8ed1f45
+		summarizeBy: none
+		sourceColumn: weekly_views
+
+	partition pageviews_weekly = m
+		mode: import
+		source =
+				let
+				    Source = ReadTable("analytical\pageviews_weekly", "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"),
+				    Typed = Table.TransformColumnTypes(Source, {{"article_id", Int64.Type}, {"entity_id", type text}, {"wiki_project", type text}, {"week_start_date", type date}, {"observed_days", Int64.Type}, {"weekly_views", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

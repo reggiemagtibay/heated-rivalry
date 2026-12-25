@@ -1,0 +1,63 @@
+/// Wikipedia articles and the dates for which each title is valid.
+table articles
+	lineageTag: d3b48ac0-1ec7-54ca-a7fc-ed9841dcf83a
+
+	/// Wikipedia page ID, unique within a language edition
+	column article_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 385086ce-c281-57b0-891a-584564823fa2
+		summarizeBy: none
+		sourceColumn: article_id
+
+	/// Identifier in entities
+	column entity_id
+		dataType: string
+		lineageTag: cdce943f-bca3-5589-8e7b-f73a6371a468
+		summarizeBy: none
+		sourceColumn: entity_id
+
+	/// Wikipedia edition, for example en.wikipedia
+	column wiki_project
+		dataType: string
+		lineageTag: c06393da-9402-504a-b2b8-31b513aa56cc
+		summarizeBy: none
+		sourceColumn: wiki_project
+
+	/// Exact article title used in the request
+	column article_title
+		dataType: string
+		lineageTag: d2a29108-ad61-5413-9673-9735e2a6fcfa
+		summarizeBy: none
+		sourceColumn: article_title
+
+	/// First day used
+	column valid_from
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: de425ede-4fe3-5816-9cfc-d40783ebe4bc
+		summarizeBy: none
+		sourceColumn: valid_from
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Last day used. Blank if open-ended
+	column valid_to
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: cf688f79-3927-566e-80aa-0a734de935bb
+		summarizeBy: none
+		sourceColumn: valid_to
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition articles = m
+		mode: import
+		source =
+				let
+				    Source = ReadTable("source\articles", "jZFdS8MwFIbv90s2SCSfTXM5BzIRGWxVL0NYz1w0a0qaKf57063IPhC9O5A8z3nzxsbk1h6MqxE0yaWvfvp07860MbzBOiE73MiHHtCH9a42mxh2w5jCiCnGNS/R49PqfkYIzaabXtFC7Syaem/SFky1dc1rZ1Z5XNm8hBEmMdE43x9RrqjiVKLquedrOOHnYBPUZunyvvh1xCjDTGZMUcmJKAZsE/+HFYWkXJTigInztBmLqUuhbSGacfVsOogOukkvYJgIzBgaKcqU0AU5CPi54A68D5+mivYDPMTOjHeucScWjinBTGVLSYQouDpY2LllsdmYmd21+65HCkxyeI5GJWWUaiHQ9KmaL5ZXXS/tegveLCF/zNju0zbEySCgfdHHscScZpXQkks+dHdZwnV3WcD6BIpqWWo0nVVXqWehaUI0qxRifu4Px/SBE5KJgbvct6+70JgX572zu+7ns44LtZZCl+h2sXj4I6kZNyG3/tuTvwE="),
+				    Typed = Table.TransformColumnTypes(Source, {{"article_id", Int64.Type}, {"entity_id", type text}, {"wiki_project", type text}, {"article_title", type text}, {"valid_from", type date}, {"valid_to", type date}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

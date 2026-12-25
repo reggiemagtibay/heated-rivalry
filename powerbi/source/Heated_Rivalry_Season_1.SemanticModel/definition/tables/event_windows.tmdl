@@ -1,0 +1,75 @@
+/// Traffic around each event. Describes timing, not cause.
+table event_windows
+	lineageTag: e3ee7b83-4935-58f2-8f1c-73b13075b9f9
+
+	/// Identifier in publicity_events
+	column event_id
+		dataType: string
+		lineageTag: 97b6c9c5-43d9-51f0-9b10-febd9c9d3d80
+		summarizeBy: none
+		sourceColumn: event_id
+
+	/// Local date of the event
+	column event_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 2fe164f0-b3da-5a88-a06f-7d4508026868
+		summarizeBy: none
+		sourceColumn: event_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Short description
+	column event
+		dataType: string
+		lineageTag: ea3278e2-e1b6-5b48-bac9-8c11c470cf8b
+		summarizeBy: none
+		sourceColumn: event
+
+	/// Classification
+	column event_type
+		dataType: string
+		lineageTag: c3113abe-21a1-537d-8af5-1fe72e9762a5
+		summarizeBy: none
+		sourceColumn: event_type
+
+	/// Identifier in entities
+	column entity_id
+		dataType: string
+		lineageTag: 29af50c3-f5d5-5041-a3ce-7b8a31e0b839
+		summarizeBy: none
+		sourceColumn: entity_id
+
+	/// Views from five to two days before
+	column baseline_views
+		dataType: int64
+		formatString: #,0
+		lineageTag: 3e417aa3-fb0f-5f26-a0ac-56b7f1963a22
+		summarizeBy: none
+		sourceColumn: baseline_views
+
+	/// Views from one day before to two days after
+	column event_views
+		dataType: int64
+		formatString: #,0
+		lineageTag: 738078ac-0a34-5ed5-9b9d-c3eca70eb190
+		summarizeBy: none
+		sourceColumn: event_views
+
+	/// Event window compared with baseline
+	column percent_change
+		dataType: double
+		lineageTag: c683e2fc-8c96-53af-a33e-4a182c94d8b9
+		summarizeBy: none
+		sourceColumn: percent_change
+
+	partition event_windows = m
+		mode: import
+		source =
+				let
+				    Source = ReadTable("analytical\event_windows", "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"),
+				    Typed = Table.TransformColumnTypes(Source, {{"event_id", type text}, {"event_date", type date}, {"event", type text}, {"event_type", type text}, {"entity_id", type text}, {"baseline_views", Int64.Type}, {"event_views", Int64.Type}, {"percent_change", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

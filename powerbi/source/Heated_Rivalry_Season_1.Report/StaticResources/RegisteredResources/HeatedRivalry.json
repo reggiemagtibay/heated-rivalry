@@ -1,0 +1,38 @@
+{
+  "name": "Heated Rivalry · Ice and Crimson",
+  "dataColors": [
+    "#E46A7D",
+    "#80A9DB",
+    "#E7C69F",
+    "#9CACB3",
+    "#B9C0CB"
+  ],
+  "background": "#101820",
+  "foreground": "#F1F4F6",
+  "tableAccent": "#E46A7D",
+  "good": "#79C9C8",
+  "neutral": "#C0CBD5",
+  "bad": "#E46A7D",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 14,
+      "color": "#F1F4F6"
+    },
+    "callout": {
+      "fontFace": "Segoe UI",
+      "fontSize": 32,
+      "color": "#F1F4F6"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 19,
+      "color": "#F1F4F6"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#F1F4F6"
+    }
+  }
+}

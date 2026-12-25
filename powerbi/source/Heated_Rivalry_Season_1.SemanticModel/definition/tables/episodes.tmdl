@@ -1,0 +1,54 @@
+/// Heated Rivalry season one episodes, from TVmaze.
+table episodes
+	lineageTag: 0187ee2c-2174-5516-8ad8-f2038070ea97
+
+	/// Identifier in entities
+	column entity_id
+		dataType: string
+		lineageTag: 8fbaeb65-cb78-5a51-b796-f7bbaabbe29e
+		summarizeBy: none
+		sourceColumn: entity_id
+
+	/// TVmaze episode ID
+	column episode_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 2e8944e4-e97c-55f7-bdac-6ba87f3f00b0
+		summarizeBy: none
+		sourceColumn: episode_id
+
+	/// Number within the season
+	column episode_number
+		dataType: int64
+		formatString: 0
+		lineageTag: 2d6d5320-3d7f-5e96-9222-d545fefcb2d6
+		summarizeBy: none
+		sourceColumn: episode_number
+
+	/// First release date
+	column air_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 05621ea7-aabb-5ef4-9ae4-18f631fd674e
+		summarizeBy: none
+		sourceColumn: air_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Address of the source
+	column source_url
+		dataType: string
+		lineageTag: e9a56c9a-2d30-5d97-b087-8752c90f44c8
+		summarizeBy: none
+		sourceColumn: source_url
+
+	partition episodes = m
+		mode: import
+		source =
+				let
+				    Source = ReadTable("source\episodes", "ldDNboMwDMDxe58lLvkAVPYc1a4oBatYCwlKDIw9/Tigrkgc2Mm++PeXjJ6Jl5pagQOl0OL76sf+gVFYinVrGUUKY2ywHqO73D+lVMKYyshbJZTQUhegFOib6JiH9JFl8zxfeertD16b0GcbmrLtKOtwNVuINFkXF1DfUkEM4YswvfOVFPrffCUPeA3BLf1A1u8D69wCGmRxMqAOAga60TPGna5F/tKVPqnrAz1fv5NwZxtR/NnVSdsc2AWQc/BARzghkAfrF+7IP3e5XJSvnC5P5vKDXAncITSB2T7x8gs="),
+				    Typed = Table.TransformColumnTypes(Source, {{"entity_id", type text}, {"episode_id", Int64.Type}, {"episode_number", Int64.Type}, {"air_date", type date}, {"source_url", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

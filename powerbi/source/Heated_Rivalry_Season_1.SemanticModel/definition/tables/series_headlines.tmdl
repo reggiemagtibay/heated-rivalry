@@ -1,0 +1,75 @@
+/// One row of headline measures for the series article.
+table series_headlines
+	lineageTag: 45d4c654-1e1d-5b9d-af8c-9c05f78f60d2
+
+	measure 'Premiere to Peak' = SELECTEDVALUE('series_headlines'[premiere_to_peak_days])
+		formatString: #,0
+		lineageTag: cdd9d0ee-c009-4bae-8287-a7915428344e
+
+	measure 'Finale to Peak' = SELECTEDVALUE('series_headlines'[finale_to_peak_days])
+		formatString: #,0
+		lineageTag: 4e03a085-035b-4ea9-bb93-6e631924ed4b
+
+	measure 'Peak Article Views' = SELECTEDVALUE('series_headlines'[peak_views])
+		formatString: #,0
+		lineageTag: d9ed84d3-1351-4169-a215-9cb0be081238
+
+	/// Views in days 1 to 84
+	column first_84_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 9f1e2102-9a1e-5045-9d7a-9dd9a553aa53
+		summarizeBy: none
+		sourceColumn: first_84_days
+
+	/// Second 28 days compared with the first
+	column block_2_growth_percent
+		dataType: double
+		lineageTag: a6304957-95ea-5733-a423-3bff591213e3
+		summarizeBy: none
+		sourceColumn: block_2_growth_percent
+
+	/// Busiest day in the first 84
+	column peak_utc_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: d3b117eb-a424-5f20-a13f-9b344b2d18bb
+		summarizeBy: none
+		sourceColumn: peak_utc_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Views on that day
+	column peak_views
+		dataType: int64
+		formatString: #,0
+		lineageTag: c64871b3-520f-5ded-a502-b314087c3bcf
+		summarizeBy: none
+		sourceColumn: peak_views
+
+	/// Days from premiere to peak
+	column premiere_to_peak_days
+		dataType: int64
+		formatString: 0
+		lineageTag: a07ec413-6516-52a5-8e74-725d074b2b0c
+		summarizeBy: none
+		sourceColumn: premiere_to_peak_days
+
+	/// Days from finale to peak
+	column finale_to_peak_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 617cdb1f-ed85-5fc8-b420-034d7ee90d24
+		summarizeBy: none
+		sourceColumn: finale_to_peak_days
+
+	partition series_headlines = m
+		mode: import
+		source =
+				let
+				    Source = ReadTable("analytical\series_headlines", "VYzLDoIwEADvfMti6JY++JpNrYs2IG3aVeLfS/DkcSaTmVNtQn6kW/g0uK45LoR0r3mXBxWukTeBwmGhl8QjEv7RO/HeoFR+Jq5MkunU52VOW1j/XWcNjtppQLwYr/w0GavRK+sAB7T9oHqFcCCihdGAct0X"),
+				    Typed = Table.TransformColumnTypes(Source, {{"first_84_days", Int64.Type}, {"block_2_growth_percent", type number}, {"peak_utc_date", type date}, {"peak_views", Int64.Type}, {"premiere_to_peak_days", Int64.Type}, {"finale_to_peak_days", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

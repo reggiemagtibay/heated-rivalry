@@ -1,0 +1,63 @@
+/// Premiere and finale dates for the four series.
+table release_dates
+	lineageTag: 2d9d99ea-38bd-5694-bc62-81ca47328a66
+
+	/// Identifier in entities
+	column entity_id
+		dataType: string
+		lineageTag: c00967ba-d2e0-5037-997a-0abdf7ff52b3
+		summarizeBy: none
+		sourceColumn: entity_id
+
+	/// Series title
+	column series
+		dataType: string
+		lineageTag: 1bda3b37-eade-5507-a283-1e2c436a79da
+		summarizeBy: none
+		sourceColumn: series
+
+	/// Wikipedia page ID, unique within a language edition
+	column article_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 79fd6033-9a9a-58cf-a646-5d6130f70b7c
+		summarizeBy: none
+		sourceColumn: article_id
+
+	/// First release date
+	column premiere
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: bbde82b4-6b71-5a89-ac48-ec5775fbb60b
+		summarizeBy: none
+		sourceColumn: premiere
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Last release date of the season
+	column finale
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 25796720-7d3a-5b1c-8d55-dd9f6e058dc8
+		summarizeBy: none
+		sourceColumn: finale
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// How episodes were released. “batch” means all at once
+	column release_cadence
+		dataType: string
+		lineageTag: 70892ebb-a123-5bc7-bfd4-53e21394e92f
+		summarizeBy: none
+		sourceColumn: release_cadence
+
+	partition release_dates = m
+		mode: import
+		source =
+				let
+				    Source = ReadTable("source\release_dates", "TY/BasMwEETv/QqR8wqklSw750LprVBCr0G1x0REsY2kxvjvazs55PZY9s3sYiihLOfQUUYKyORTCW3ENpkSbgEJ1IfBR1BChM84t77D0OLt9KOUpk/4gk58h7uPaaFG22NlKkOsuJJaS26eyJIdHco8Ckwhj91aJsoFg5iBa1wOex7TV9+Ld3+b/jLVjbLWmXoLcFKtGeYVf31pL7tl6AMxjrM4JX9fr0yrq7m2R6c2wUitJNdPZKkrenTust1eSCWXcZqQyLlKG9vYbZulspL5FR+l/w=="),
+				    Typed = Table.TransformColumnTypes(Source, {{"entity_id", type text}, {"series", type text}, {"article_id", Int64.Type}, {"premiere", type date}, {"finale", type date}, {"release_cadence", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

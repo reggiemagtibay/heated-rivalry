@@ -1,0 +1,83 @@
+/// Search interest by place, October 1, 2025 to March 31, 2026.
+table google_trends_regions
+	lineageTag: b0731012-70b6-5dd3-9713-843fb26f2350
+
+	measure 'Regional Search Interest' = IF(HASONEVALUE('google_trends_regions'[query_group]) && HASONEVALUE('google_trends_regions'[topic_id]) && HASONEVALUE('google_trends_regions'[region_label]), SELECTEDVALUE('google_trends_regions'[interest_index]))
+		formatString: #,0
+		lineageTag: ef5711de-704e-4e59-a744-3241a67a3fcc
+
+	measure 'Scored Regional Labels' = IF(HASONEVALUE('google_trends_regions'[query_group]), COUNT('google_trends_regions'[interest_index]))
+		formatString: #,0
+		lineageTag: 2ad46a33-0358-42a4-be46-20dc5f9237fa
+
+	measure 'Regional Labels' = IF(HASONEVALUE('google_trends_regions'[query_group]), DISTINCTCOUNT('google_trends_regions'[region_label]))
+		formatString: #,0
+		lineageTag: 26f9132c-7d21-4ecf-810e-f65915ae2c83
+
+	/// Google Trends query. Scores can be compared only inside one group
+	column query_group
+		dataType: string
+		lineageTag: 35e0f86c-591e-5bb6-bb4b-da7eb8e36a8a
+		summarizeBy: none
+		sourceColumn: query_group
+
+	/// Identifier in entities
+	column entity_id
+		dataType: string
+		lineageTag: 22115e0e-09b9-5208-8fc5-d952432649c0
+		summarizeBy: none
+		sourceColumn: entity_id
+
+	/// Google Trends topic
+	column topic_label
+		dataType: string
+		lineageTag: 214ea6bd-90c1-562e-9342-763ff2814af2
+		summarizeBy: none
+		sourceColumn: topic_label
+
+	/// Google topic identifier
+	column topic_id
+		dataType: string
+		lineageTag: 8d2d248b-4351-51c6-9005-8e7f5481cccc
+		summarizeBy: none
+		sourceColumn: topic_id
+
+	/// Place name used by Google. Georgia is the country
+	column region_label
+		dataType: string
+		lineageTag: d03c64ed-e472-50ef-8340-6c205c1e03db
+		summarizeBy: none
+		sourceColumn: region_label
+
+	/// Share of local searches, scaled to 100. Blank means no score, not zero
+	column interest_index
+		dataType: int64
+		formatString: 0
+		lineageTag: adace81d-0fcb-5ebe-ad06-ee6636106b98
+		summarizeBy: none
+		sourceColumn: interest_index
+
+	/// scored or no_score
+	column value_status
+		dataType: string
+		lineageTag: d7a156c6-5f61-57c4-8a4e-54c55d9bd123
+		summarizeBy: none
+		sourceColumn: value_status
+
+	column score_band
+		dataType: string
+		lineageTag: f080390b-2738-5926-b25b-00c62d738284
+		summarizeBy: none
+		sourceColumn: score_band
+
+	partition google_trends_regions = m
+		mode: import
+		source =
+				let
+				    Source = ReadTable("source\google_trends_regions", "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"),
+				    Typed = Table.TransformColumnTypes(Source, {{"query_group", type text}, {"entity_id", type text}, {"topic_label", type text}, {"topic_id", type text}, {"region_label", type text}, {"interest_index", Int64.Type}, {"value_status", type text}}, "en-US"),
+				    Labels = Table.AddColumn(Typed, "score_band", each if [interest_index] = null then null else if [interest_index] >= 51 then "51–100" else "1–50", type nullable text)
+				in
+				    Labels
+
+	annotation PBI_ResultType = Table
